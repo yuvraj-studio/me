@@ -1,0 +1,2237 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agnes Cake & Bakery | Sukabumi Artisan Cakes, Pastries & Dessert Boxes</title>
+  <meta name="description" content="Agnes Cake & Bakery Sukabumi — Aneka Cake Potong, Roti Manis, Roti Sobek, Tiger Soes, Millecrepes, Dessert Box, Kue Ulang Tahun & Pizza Roll. Buka setiap hari 07.30–21.00 WIB. Minimal Order H-2." />
+
+  <!--
+    ASSET FOLDER: assets/agnescake/
+    1.  assets/agnescake/aneka-cake-potong.jpg                  -> Aneka Cake Potong (Tarcis & Vanila Cake)
+    2.  assets/agnescake/aneka-cake-potong-bolu-rollcake.jpg    -> Aneka Cake Potong (Bolu Jadul & Rollcake)
+    3.  assets/agnescake/aneka-roti-manis.jpg                   -> Aneka Roti Manis
+    4.  assets/agnescake/garlic-cheese-bread-roti-coklat-lumer.jpg -> Garlic Cheese Bread & Roti Coklat Lumer
+    5.  assets/agnescake/cemilan-mini.jpg                       -> Cemilan Mini (Lekker Holland Mini, Brownies Mini/Slice, Long Cream Puff)
+    6.  assets/agnescake/cemilan.jpg                            -> Cemilan Box (Pie Brownies, Pie Nanas, Banana Milk Crispy, Bolu Karamel, dll)
+    7.  assets/agnescake/dessert-box-bento.jpg                  -> Dessert Box & Bento Mousecake
+    8.  assets/agnescake/dessert-box.jpg                        -> Dessert Box Square (Milkhbath, Ciscuit, Nutella, Tiramisu, Milo)
+    9.  assets/agnescake/dessert.jpg                            -> Dessert Collection (Tiramisusu 6 Layer, Burnt Cheesecake, Dubai Dessert, dll)
+    10. assets/agnescake/kue-ulang-tahun.jpg                    -> Kue Ulang Tahun Ready Stock
+    11. assets/agnescake/millecrepes.jpg                        -> Millecrepes
+    12. assets/agnescake/pizza-hitz-pizza-roll.jpg              -> Pizza Hitz & Pizza Roll
+    13. assets/agnescake/roti-sobek.jpg                         -> Roti Sobek
+    14. assets/agnescake/tiger-soes.jpg                         -> Tiger Soes (Best Seller - 1 Box Isi 9 Pcs)
+    15. assets/agnescake/instagram-profile.jpg                  -> Instagram Profile (@agnes_cake_and_bakery)
+    16. assets/agnescake/owner-agnes-kitchen.jpg                -> Owner / Founder Portrait (Agnes Kitchen Sukabumi)
+  -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --emerald-950: #062b1d;
+      --emerald-900: #0a3f2b;
+      --emerald-800: #0e543a;
+      --emerald-700: #146c4b;
+      --gold-200: #f3e6c4;
+      --gold-300: #e6cf94;
+      --gold-400: #d5b467;
+      --gold-500: #bfa054;
+      --cocoa-950: #1f0e08;
+      --cocoa-900: #33180e;
+      --cocoa-800: #4a2416;
+      --cream-50: #fdfbf7;
+      --cream-100: #f7f2e7;
+      --cream-200: #ede3cf;
+      --text-main: #24150f;
+      --text-muted: #665147;
+      --radius-sm: 12px;
+      --radius-md: 18px;
+      --radius-lg: 26px;
+      --radius-xl: 36px;
+      --shadow-soft: 0 12px 35px -10px rgba(31, 14, 8, 0.1);
+      --shadow-card: 0 18px 45px -15px rgba(10, 63, 43, 0.14);
+      --shadow-gold: 0 14px 32px -10px rgba(191, 160, 84, 0.4);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--cream-50);
+      color: var(--text-main);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, .font-serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      letter-spacing: -0.01em;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .bg-pattern {
+      background-image:
+        radial-gradient(circle at 12% 18%, rgba(213, 180, 103, 0.14) 0%, transparent 40%),
+        radial-gradient(circle at 88% 12%, rgba(14, 84, 58, 0.08) 0%, transparent 38%),
+        radial-gradient(circle at 50% 80%, rgba(191, 160, 84, 0.09) 0%, transparent 45%);
+    }
+
+    .top-bar {
+      background: linear-gradient(90deg, var(--emerald-950), var(--emerald-900), var(--emerald-950));
+      color: var(--gold-200);
+      font-size: 0.82rem;
+      font-weight: 500;
+      padding: 9px 16px;
+      border-bottom: 1px solid rgba(213, 180, 103, 0.25);
+    }
+
+    .top-bar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 12px 28px;
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    .top-bar-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .top-bar-item svg {
+      width: 15px;
+      height: 15px;
+      color: var(--gold-300);
+      flex-shrink: 0;
+    }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: rgba(253, 251, 247, 0.88);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(213, 180, 103, 0.28);
+      transition: box-shadow 0.25s ease;
+    }
+
+    .navbar.scrolled {
+      box-shadow: 0 10px 30px rgba(31, 14, 8, 0.08);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 20px;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-crest {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, var(--emerald-800), var(--emerald-950));
+      border: 2px solid var(--gold-400);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 16px rgba(10, 63, 43, 0.22);
+      flex-shrink: 0;
+    }
+
+    .brand-text-wrap {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+
+    .brand-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--emerald-900);
+      letter-spacing: 0.01em;
+    }
+
+    .brand-sub {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--cocoa-800);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--cocoa-900);
+      position: relative;
+      padding: 6px 0;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--emerald-800), var(--gold-400));
+      transition: width 0.25s ease;
+      border-radius: 99px;
+    }
+
+    .nav-links a:hover {
+      color: var(--emerald-800);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .cart-trigger {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: var(--cream-100);
+      border: 1px solid var(--cream-200);
+      color: var(--cocoa-900);
+      font-size: 0.88rem;
+      font-weight: 700;
+      transition: all 0.22s ease;
+    }
+
+    .cart-trigger:hover {
+      background: var(--gold-200);
+      border-color: var(--gold-400);
+    }
+
+    .cart-badge {
+      min-width: 22px;
+      height: 22px;
+      padding: 0 6px;
+      border-radius: 999px;
+      background: var(--emerald-800);
+      color: #fff;
+      font-size: 0.75rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--emerald-800), var(--emerald-950));
+      color: var(--gold-200);
+      font-size: 0.9rem;
+      font-weight: 700;
+      border: 1px solid rgba(213, 180, 103, 0.4);
+      box-shadow: 0 10px 24px -8px rgba(10, 63, 43, 0.45);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 30px -10px rgba(10, 63, 43, 0.55);
+    }
+
+    .btn-gold {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 13px 26px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--gold-300), var(--gold-500));
+      color: var(--cocoa-950);
+      font-size: 0.92rem;
+      font-weight: 800;
+      box-shadow: var(--shadow-gold);
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.04);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 12px 24px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.65);
+      color: var(--emerald-900);
+      border: 1.5px solid var(--emerald-800);
+      font-size: 0.92rem;
+      font-weight: 700;
+      transition: all 0.2s ease;
+    }
+
+    .btn-outline:hover {
+      background: var(--emerald-900);
+      color: #fff;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--cream-100);
+      border: 1px solid var(--cream-200);
+      align-items: center;
+      justify-content: center;
+      color: var(--emerald-900);
+    }
+
+    .hero {
+      position: relative;
+      padding: 58px 0 78px;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 7px 16px;
+      border-radius: 999px;
+      background: rgba(14, 84, 58, 0.08);
+      border: 1px solid rgba(14, 84, 58, 0.22);
+      color: var(--emerald-900);
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .hero-pill-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #16a34a;
+      box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.2);
+    }
+
+    .hero-title {
+      font-size: clamp(2.65rem, 5vw, 4.35rem);
+      font-weight: 700;
+      line-height: 1.04;
+      color: var(--cocoa-950);
+      margin-bottom: 20px;
+    }
+
+    .hero-title span {
+      color: var(--emerald-800);
+      font-style: italic;
+    }
+
+    .hero-desc {
+      font-size: 1.06rem;
+      color: var(--text-muted);
+      max-width: 560px;
+      margin-bottom: 30px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 36px;
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      padding-top: 26px;
+      border-top: 1px solid var(--cream-200);
+    }
+
+    .metric-card {
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(213, 180, 103, 0.3);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+    }
+
+    .metric-val {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.7rem;
+      font-weight: 700;
+      color: var(--emerald-900);
+      line-height: 1.1;
+    }
+
+    .metric-label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+
+    .hero-showcase {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .hero-showcase-col {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .hero-showcase-col.offset {
+      margin-top: 28px;
+    }
+
+    .showcase-frame {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 2px solid rgba(213, 180, 103, 0.45);
+      box-shadow: var(--shadow-card);
+      background: var(--cocoa-900);
+      aspect-ratio: 4 / 5;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .showcase-frame:hover {
+      transform: translateY(-5px);
+    }
+
+    .showcase-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .showcase-frame:hover img {
+      transform: scale(1.04);
+    }
+
+    .showcase-tag {
+      position: absolute;
+      left: 12px;
+      right: 12px;
+      bottom: 12px;
+      background: rgba(6, 43, 29, 0.86);
+      backdrop-filter: blur(8px);
+      color: var(--gold-200);
+      padding: 8px 12px;
+      border-radius: 12px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 1px solid rgba(213, 180, 103, 0.35);
+    }
+
+    .floating-bestseller {
+      position: absolute;
+      top: -14px;
+      right: -10px;
+      z-index: 4;
+      background: linear-gradient(135deg, #facc15, #eab308);
+      color: var(--cocoa-950);
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      box-shadow: 0 12px 24px rgba(234, 179, 8, 0.38);
+      border: 2px solid #fff;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transform: rotate(3deg);
+    }
+
+    .section {
+      padding: 84px 0;
+    }
+
+    .section-dark {
+      background: linear-gradient(160deg, var(--cocoa-950) 0%, var(--cocoa-900) 50%, var(--emerald-950) 100%);
+      color: var(--cream-50);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 48px;
+    }
+
+    .section-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--emerald-800);
+      margin-bottom: 10px;
+    }
+
+    .section-dark .section-eyebrow {
+      color: var(--gold-300);
+    }
+
+    .section-title {
+      font-size: clamp(2.1rem, 3.8vw, 3.2rem);
+      font-weight: 700;
+      line-height: 1.1;
+      margin-bottom: 14px;
+    }
+
+    .section-subtitle {
+      font-size: 1rem;
+      color: var(--text-muted);
+    }
+
+    .section-dark .section-subtitle {
+      color: rgba(243, 230, 196, 0.78);
+    }
+
+    .filter-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      margin-bottom: 36px;
+    }
+
+    .search-bar-wrap {
+      max-width: 520px;
+      width: 100%;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    .search-bar-wrap svg {
+      position: absolute;
+      left: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 19px;
+      height: 19px;
+      color: var(--text-muted);
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 14px 20px 14px 48px;
+      border-radius: 999px;
+      border: 1.5px solid var(--cream-200);
+      background: #fff;
+      font-family: inherit;
+      font-size: 0.94rem;
+      color: var(--text-main);
+      box-shadow: var(--shadow-soft);
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .search-input:focus {
+      border-color: var(--emerald-800);
+    }
+
+    .category-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .tab-btn {
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: #fff;
+      border: 1px solid var(--cream-200);
+      color: var(--cocoa-900);
+      font-size: 0.85rem;
+      font-weight: 700;
+      transition: all 0.22s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--gold-400);
+      background: var(--cream-100);
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, var(--emerald-800), var(--emerald-950));
+      color: var(--gold-200);
+      border-color: var(--emerald-900);
+      box-shadow: 0 8px 20px -6px rgba(10, 63, 43, 0.4);
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .menu-card {
+      background: #fff;
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(213, 180, 103, 0.28);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.26s ease, box-shadow 0.26s ease;
+    }
+
+    .menu-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-card);
+    }
+
+    .menu-card-media {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      background: var(--cream-100);
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .menu-card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+
+    .menu-card:hover .menu-card-media img {
+      transform: scale(1.05);
+    }
+
+    .menu-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(6, 43, 29, 0.88);
+      color: var(--gold-200);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      border: 1px solid rgba(213, 180, 103, 0.4);
+    }
+
+    .menu-badge.bestseller {
+      background: linear-gradient(135deg, #facc15, #eab308);
+      color: var(--cocoa-950);
+      border-color: #fff;
+    }
+
+    .menu-zoom-hint {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--emerald-900);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    .menu-card-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .menu-cat-label {
+      font-size: 0.73rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--emerald-800);
+      margin-bottom: 6px;
+    }
+
+    .menu-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.48rem;
+      font-weight: 700;
+      color: var(--cocoa-950);
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+
+    .variant-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+
+    .variant-pill {
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--cream-100);
+      color: var(--cocoa-800);
+      border: 1px solid var(--cream-200);
+    }
+
+    .menu-card-footer {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px dashed var(--cream-200);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .add-btn {
+      flex: 1;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: var(--emerald-900);
+      color: var(--gold-200);
+      font-size: 0.82rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background 0.2s ease;
+    }
+
+    .add-btn:hover {
+      background: var(--emerald-800);
+    }
+
+    .wa-quick-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #dcfce7;
+      color: #15803d;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.2s ease, background 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .wa-quick-btn:hover {
+      background: #22c55e;
+      color: #fff;
+      transform: scale(1.06);
+    }
+
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .poster-card {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid rgba(213, 180, 103, 0.35);
+      background: rgba(255, 255, 255, 0.05);
+      cursor: pointer;
+      transition: transform 0.28s ease, border-color 0.28s ease;
+    }
+
+    .poster-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--gold-300);
+    }
+
+    .poster-card img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+    }
+
+    .poster-caption {
+      padding: 12px 14px;
+      background: rgba(18, 10, 6, 0.85);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .poster-caption span {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--gold-200);
+    }
+
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .founder-card {
+      position: relative;
+      border-radius: var(--radius-xl);
+      background: #fff;
+      padding: 20px;
+      border: 1.5px solid rgba(213, 180, 103, 0.4);
+      box-shadow: var(--shadow-card);
+    }
+
+    .founder-media-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 14px;
+      align-items: stretch;
+    }
+
+    .founder-photo-wrap {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: var(--cream-100);
+      position: relative;
+      min-height: 290px;
+    }
+
+    .founder-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .ig-proof-wrap {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: #0d0f12;
+      border: 1px solid rgba(213, 180, 103, 0.35);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 12px;
+      color: #fff;
+    }
+
+    .ig-proof-wrap img {
+      width: 100%;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+
+    .ig-proof-footer {
+      padding-top: 10px;
+      font-size: 0.78rem;
+      color: var(--gold-200);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .story-points {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin: 26px 0 30px;
+    }
+
+    .story-point {
+      background: #fff;
+      border: 1px solid var(--cream-200);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .story-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: rgba(14, 84, 58, 0.1);
+      color: var(--emerald-800);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .social-hub-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+      margin-bottom: 42px;
+    }
+
+    .social-card {
+      background: #fff;
+      border: 1px solid var(--cream-200);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.22s ease, border-color 0.22s ease;
+    }
+
+    .social-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold-400);
+    }
+
+    .social-icon-box {
+      width: 52px;
+      height: 52px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: #fff;
+    }
+
+    .bg-ig { background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af); }
+    .bg-tt { background: #111827; }
+    .bg-fb { background: #1877f2; }
+    .bg-wa { background: #16a34a; }
+    .bg-th { background: #1f2937; }
+    .bg-lk { background: linear-gradient(135deg, var(--emerald-800), var(--emerald-950)); }
+
+    .social-meta small {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+    }
+
+    .social-meta strong {
+      display: block;
+      font-size: 1rem;
+      color: var(--cocoa-950);
+      word-break: break-word;
+    }
+
+    .contact-panel {
+      background: linear-gradient(145deg, var(--emerald-950), var(--emerald-900));
+      border-radius: var(--radius-xl);
+      padding: 40px;
+      color: #fff;
+      border: 1.5px solid rgba(213, 180, 103, 0.35);
+      display: grid;
+      grid-template-columns: 1fr 1.05fr;
+      gap: 36px;
+      align-items: center;
+      box-shadow: var(--shadow-card);
+    }
+
+    .contact-info-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .contact-info-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(213, 180, 103, 0.22);
+      padding: 14px 18px;
+      border-radius: var(--radius-md);
+    }
+
+    .order-form-box {
+      background: #fff;
+      color: var(--text-main);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--cocoa-900);
+      margin-bottom: 6px;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--cream-200);
+      font-family: inherit;
+      font-size: 0.92rem;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .form-control:focus {
+      border-color: var(--emerald-800);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    footer {
+      background: var(--cocoa-950);
+      color: var(--gold-200);
+      padding: 52px 0 28px;
+      border-top: 2px solid rgba(213, 180, 103, 0.3);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 32px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(213, 180, 103, 0.18);
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: rgba(243, 230, 196, 0.72);
+    }
+
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 8, 5, 0.6);
+      backdrop-filter: blur(4px);
+      z-index: 120;
+      display: none;
+      justify-content: flex-end;
+    }
+
+    .drawer-backdrop.open {
+      display: flex;
+    }
+
+    .cart-drawer {
+      width: 100%;
+      max-width: 420px;
+      background: var(--cream-50);
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      padding: 24px;
+      box-shadow: -15px 0 40px rgba(0,0,0,0.25);
+    }
+
+    .cart-items {
+      flex: 1;
+      overflow-y: auto;
+      margin: 18px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .cart-item {
+      background: #fff;
+      border: 1px solid var(--cream-200);
+      border-radius: 14px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .qty-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--cream-100);
+      padding: 4px 8px;
+      border-radius: 999px;
+    }
+
+    .qty-btn {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #fff;
+      font-weight: 800;
+      color: var(--emerald-900);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 150;
+      background: rgba(10, 6, 4, 0.88);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox-content {
+      position: relative;
+      max-width: 720px;
+      width: 100%;
+      background: var(--cocoa-950);
+      border: 2px solid var(--gold-400);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.6);
+    }
+
+    .lightbox-content img {
+      width: 100%;
+      max-height: 76vh;
+      object-fit: contain;
+      background: #140b07;
+    }
+
+    .lightbox-bar {
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: var(--gold-200);
+      background: var(--cocoa-900);
+    }
+
+    .lightbox-close {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.14);
+      color: #fff;
+      font-size: 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .floating-wa {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 80;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 20px;
+      border-radius: 999px;
+      background: #16a34a;
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.9rem;
+      box-shadow: 0 14px 30px rgba(22, 163, 74, 0.42);
+      border: 2px solid #fff;
+      transition: transform 0.2s ease;
+    }
+
+    .floating-wa:hover {
+      transform: translateY(-3px) scale(1.03);
+    }
+
+    .mobile-nav-panel {
+      display: none;
+      background: var(--cream-50);
+      border-bottom: 1px solid var(--cream-200);
+      padding: 16px 24px 24px;
+    }
+
+    .mobile-nav-panel.open {
+      display: block;
+    }
+
+    .mobile-nav-panel a {
+      display: block;
+      padding: 11px 0;
+      font-weight: 700;
+      color: var(--cocoa-900);
+      border-bottom: 1px dashed var(--cream-200);
+    }
+
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .story-grid,
+      .contact-panel {
+        grid-template-columns: 1fr;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links,
+      .nav-actions .btn-primary {
+        display: none;
+      }
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+      .hero-metrics {
+        grid-template-columns: 1fr;
+      }
+      .founder-media-grid {
+        grid-template-columns: 1fr;
+      }
+      .story-points,
+      .form-row,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .contact-panel {
+        padding: 24px;
+      }
+      .floating-wa span {
+        display: none;
+      }
+      .floating-wa {
+        padding: 14px;
+      }
+    }
+  </style>
+</head>
+<body class="bg-pattern">
+
+  <!-- Announcement Strip -->
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <span class="top-bar-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Cake &amp; Bakery Sukabumi
+      </span>
+      <span class="top-bar-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        Buka Setiap Hari • 07.30 – 21.00 WIB
+      </span>
+      <span class="top-bar-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Minimal Order H-2 • Order via WhatsApp 0858 1121 3243
+      </span>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand-logo">
+        <div class="brand-crest" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+            <path d="M16 26V8" stroke="#e6cf94" stroke-width="2" stroke-linecap="round"/>
+            <path d="M16 11C12 10.5 9.5 7.5 10 4.5C13 5 15.5 7.5 16 11Z" fill="#e6cf94"/>
+            <path d="M16 11C20 10.5 22.5 7.5 22 4.5C19 5 16.5 7.5 16 11Z" fill="#d5b467"/>
+            <path d="M16 17C11.5 16.5 8.5 13.5 9 10C12.5 10.5 15.2 13.2 16 17Z" fill="#e6cf94"/>
+            <path d="M16 17C20.5 16.5 23.5 13.5 23 10C19.5 10.5 16.8 13.2 16 17Z" fill="#d5b467"/>
+            <path d="M16 23C12 22.5 9.5 19.5 10 16.5C13 17 15.5 19.5 16 23Z" fill="#e6cf94"/>
+            <path d="M16 23C20 22.5 22.5 19.5 22 16.5C19 17 16.5 19.5 16 23Z" fill="#d5b467"/>
+          </svg>
+        </div>
+        <div class="brand-text-wrap">
+          <span class="brand-name">Agnes</span>
+          <span class="brand-sub">Cake &amp; Bakery</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#menu">Menu Produk</a></li>
+        <li><a href="#katalog">Katalog Poster</a></li>
+        <li><a href="#tentang">Tentang Kami</a></li>
+        <li><a href="#sosmed">Social Media</a></li>
+        <li><a href="#kontak">Order &amp; Kontak</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="cart-trigger" id="openCartBtn" aria-label="Buka Daftar Pesanan">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span>Pesanan</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <a href="https://wa.me/6285811213243?text=Halo%20Agnes%20Cake%20%26%20Bakery%2C%20saya%20ingin%20tanya%20katalog%20dan%20pemesanan." target="_blank" rel="noopener" class="btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          Order WhatsApp
+        </a>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav-panel" id="mobileNavPanel">
+      <a href="#menu">Menu Produk</a>
+      <a href="#katalog">Katalog Poster</a>
+      <a href="#tentang">Tentang Kami</a>
+      <a href="#sosmed">Social Media</a>
+      <a href="#kontak">Order &amp; Kontak</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-pill">
+          <span class="hero-pill-dot"></span>
+          <span>Sukabumi Favorite Bakery • Buka Setiap Hari 07.30–21.00 WIB</span>
+        </div>
+
+        <h1 class="hero-title">
+          Kue Lembut, <span>Roti Hangat</span> &amp; Dessert Istimewa Setiap Hari.
+        </h1>
+
+        <p class="hero-desc">
+          Selamat datang di <strong>Agnes Cake &amp; Bakery</strong>. Dari <em>Tiger Soes</em> isi lumer yang menjadi Best Seller, <em>Garlic Cheese Bread</em>, <em>Millecrepes</em> berlapis lembut, hingga <em>Kue Ulang Tahun Ready Stock</em> &amp; aneka <em>Dessert Box</em> — semua dibuat fresh dengan bahan pilihan di Sukabumi.
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="#menu" class="btn-gold">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            Jelajahi Semua Menu
+          </a>
+          <a href="https://lynk.id/agneskitchen" target="_blank" rel="noopener" class="btn-outline">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+            lynk.id/agneskitchen
+          </a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric-card">
+            <div class="metric-val">6.797+</div>
+            <div class="metric-label">Followers Instagram Aktif</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val">60+ Varian</div>
+            <div class="metric-label">Cake, Roti, Dessert &amp; Pastry</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val">H-2</div>
+            <div class="metric-label">Minimal Pre-Order Fresh</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Collage -->
+      <div class="hero-showcase">
+        <div class="floating-bestseller">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          Best Seller: Tiger Soes
+        </div>
+        <div class="hero-showcase-col">
+          <div class="showcase-frame" data-asset-key="tigerSoes" data-caption="Tiger Soes Vanilla & Coklat (1 Box Isi 9 Pcs)">
+            <img src="assets/agnescake/tiger-soes.jpg" alt="Tiger Soes Agnes Cake and Bakery" />
+            <div class="showcase-tag">
+              <span>Tiger Soes • 9 Pcs/Box</span>
+              <span>Lihat &rarr;</span>
+            </div>
+          </div>
+          <div class="showcase-frame" data-asset-key="millecrepes" data-caption="Aneka Millecrepes — Vanilla, Coklat, Matcha, Redvelvet, Tiramisu">
+            <img src="assets/agnescake/millecrepes.jpg" alt="Millecrepes Agnes Cake and Bakery" />
+            <div class="showcase-tag">
+              <span>Millecrepes Series</span>
+              <span>Lihat &rarr;</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-showcase-col offset">
+          <div class="showcase-frame" data-asset-key="garlicBread" data-caption="Garlic Cheese Bread & Roti Coklat Lumer">
+            <img src="assets/agnescake/garlic-cheese-bread-roti-coklat-lumer.jpg" alt="Garlic Cheese Bread dan Roti Coklat Lumer" />
+            <div class="showcase-tag">
+              <span>Garlic Cheese Bread</span>
+              <span>Lihat &rarr;</span>
+            </div>
+          </div>
+          <div class="showcase-frame" data-asset-key="kueUlangTahun" data-caption="Kue Ulang Tahun Ready Stock">
+            <img src="assets/agnescake/kue-ulang-tahun.jpg" alt="Kue Ulang Tahun Ready Stock" />
+            <div class="showcase-tag">
+              <span>Kue Ulang Tahun</span>
+              <span>Lihat &rarr;</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Menu Showcase -->
+  <section class="section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2l3 7h7l-5.5 4.2L18.5 21 12 16.8 5.5 21l2-7.8L2 9h7l3-7z"/></svg>
+          Katalog Menu Lengkap
+        </span>
+        <h2 class="section-title">Pilihan Spesial Agnes Cake &amp; Bakery</h2>
+        <p class="section-subtitle">
+          Cari menu favorit Anda, klik gambar untuk melihat poster katalog asli, atau tambahkan ke daftar pesanan untuk langsung dikirim ke WhatsApp kami.
+        </p>
+      </div>
+
+      <div class="filter-controls">
+        <div class="search-bar-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" id="menuSearch" class="search-input" placeholder="Cari varian: Tiger Soes, Tarcis, Roti Sobek, Millecrepes, Dubai Dessert..." />
+        </div>
+
+        <div class="category-tabs" id="categoryTabs">
+          <button class="tab-btn active" data-cat="all">Semua Menu</button>
+          <button class="tab-btn" data-cat="cake-potong">Cake Potong &amp; Bolu</button>
+          <button class="tab-btn" data-cat="roti">Roti Manis &amp; Sobek</button>
+          <button class="tab-btn" data-cat="cemilan">Cemilan &amp; Tiger Soes</button>
+          <button class="tab-btn" data-cat="dessert">Dessert &amp; Bento</button>
+          <button class="tab-btn" data-cat="ultah">Kue Ulang Tahun</button>
+          <button class="tab-btn" data-cat="millecrepes">Millecrepes</button>
+          <button class="tab-btn" data-cat="pizza">Pizza Hitz &amp; Roll</button>
+        </div>
+      </div>
+
+      <div class="menu-grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <!-- Complete 14 Poster Gallery -->
+  <section class="section section-dark" id="katalog">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          Official Product Catalog
+        </span>
+        <h2 class="section-title">Galeri 14 Poster Katalog Resmi</h2>
+        <p class="section-subtitle">
+          Seluruh foto produk asli dari Agnes Cake &amp; Bakery. Klik poster mana saja untuk memperbesar tampilan detail varian produk.
+        </p>
+      </div>
+
+      <div class="catalog-grid" id="posterGallery"></div>
+    </div>
+  </section>
+
+  <!-- About Founder & Community Proof -->
+  <section class="section" id="tentang">
+    <div class="container story-grid">
+      <div class="founder-card">
+        <div class="founder-media-grid">
+          <div class="founder-photo-wrap">
+            <img id="ownerImg" src="assets/agnescake/owner-agnes-kitchen.jpg" alt="Owner Agnes Cake and Bakery Sukabumi" />
+          </div>
+          <div class="ig-proof-wrap">
+            <img id="igProfileImg" src="assets/agnescake/instagram-profile.jpg" alt="Profil Instagram @agnes_cake_and_bakery" />
+            <div class="ig-proof-footer">
+              <span>@agnes_cake_and_bakery</span>
+              <a href="https://instagram.com/agnes_cake_and_bakery" target="_blank" rel="noopener" style="text-decoration: underline;">Kunjungi IG</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <span class="section-eyebrow">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          Agnes Kitchen • Sukabumi
+        </span>
+        <h2 class="section-title">Dibuat dengan Cinta, Bahan Premium &amp; Standar Higienis</h2>
+        <p class="section-subtitle" style="margin-bottom: 14px;">
+          Berawal dari dapur rumahan di Sukabumi hingga dipercaya oleh ribuan pelanggan setia, <strong>Agnes Cake &amp; Bakery</strong> menghadirkan roti, kue potong, dessert box, hingga kue ulang tahun dengan cita rasa autentik yang selalu konsisten.
+        </p>
+
+        <div class="story-points">
+          <div class="story-point">
+            <div class="story-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <strong style="display:block; font-size:0.95rem;">Buka Setiap Hari</strong>
+              <span style="font-size:0.82rem; color:var(--text-muted);">07.30 – 21.00 WIB</span>
+            </div>
+          </div>
+
+          <div class="story-point">
+            <div class="story-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/></svg>
+            </div>
+            <div>
+              <strong style="display:block; font-size:0.95rem;">Minimal Order H-2</strong>
+              <span style="font-size:0.82rem; color:var(--text-muted);">Freshly baked by order</span>
+            </div>
+          </div>
+
+          <div class="story-point">
+            <div class="story-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.2L18.5 21 12 16.8 5.5 21l2-7.8L2 9h7l3-7z"/></svg>
+            </div>
+            <div>
+              <strong style="display:block; font-size:0.95rem;">Ready Stock Tart</strong>
+              <span style="font-size:0.82rem; color:var(--text-muted);">Matcha, Redvelvet, Blackforest</span>
+            </div>
+          </div>
+
+          <div class="story-point">
+            <div class="story-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <strong style="display:block; font-size:0.95rem;">Sukabumi Area</strong>
+              <span style="font-size:0.82rem; color:var(--text-muted);">Pickup &amp; delivery tersedia</span>
+            </div>
+          </div>
+        </div>
+
+        <a href="#kontak" class="btn-primary">
+          Pesan Sekarang via WhatsApp
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Complete Social Media Handles -->
+  <section class="section" style="padding-top: 20px;" id="sosmed">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+          Terhubung Bersama Kami
+        </span>
+        <h2 class="section-title">Official Social Media &amp; Link Hub</h2>
+        <p class="section-subtitle">
+          Ikuti update menu terbaru, promo harian, serta behind-the-scenes baking kami di seluruh kanal resmi Agnes Cake &amp; Bakery.
+        </p>
+      </div>
+
+      <div class="social-hub-grid">
+        <a href="https://instagram.com/agnes_cake_and_bakery" target="_blank" rel="noopener" class="social-card">
+          <div class="social-icon-box bg-ig">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </div>
+          <div class="social-meta">
+            <small>Instagram</small>
+            <strong>@agnes_cake_and_bakery</strong>
+          </div>
+        </a>
+
+        <a href="https://www.tiktok.com/@agneskhitcen01" target="_blank" rel="noopener" class="social-card">
+          <div class="social-icon-box bg-tt">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+          </div>
+          <div class="social-meta">
+            <small>TikTok</small>
+            <strong>@agneskhitcen01</strong>
+          </div>
+        </a>
+
+        <a href="https://www.facebook.com/search/top?q=agnes%20khitcen" target="_blank" rel="noopener" class="social-card">
+          <div class="social-icon-box bg-fb">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </div>
+          <div class="social-meta">
+            <small>Facebook</small>
+            <strong>agnes khitcen</strong>
+          </div>
+        </a>
+
+        <a href="https://www.threads.net/@agnes_cake_and_bakery" target="_blank" rel="noopener" class="social-card">
+          <div class="social-icon-box bg-th">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12a7 7 0 1 0-3.2 5.9"/><path d="M15.5 9.5c-.5-1.4-1.8-2.2-3.4-2.2-2.2 0-3.8 1.7-3.8 4.2 0 2.5 1.5 4.2 3.8 4.2 2 0 3.4-1.3 3.4-3.2 0-1.6-1-2.7-2.6-2.7-1.4 0-2.4.9-2.4 2.1"/></svg>
+          </div>
+          <div class="social-meta">
+            <small>Threads</small>
+            <strong>@agnes_cake_and_bakery</strong>
+          </div>
+        </a>
+
+        <a href="https://wa.me/6285811213243" target="_blank" rel="noopener" class="social-card">
+          <div class="social-icon-box bg-wa">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </div>
+          <div class="social-meta">
+            <small>WhatsApp Order</small>
+            <strong>0858 1121 3243</strong>
+          </div>
+        </a>
+
+        <a href="https://lynk.id/agneskitchen" target="_blank" rel="noopener" class="social-card">
+          <div class="social-icon-box bg-lk">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          </div>
+          <div class="social-meta">
+            <small>Official Bio Link</small>
+            <strong>lynk.id/agneskitchen</strong>
+          </div>
+        </a>
+      </div>
+
+      <!-- Contact & Quick Pre-Order Panel -->
+      <div class="contact-panel" id="kontak">
+        <div>
+          <span class="section-eyebrow" style="color: var(--gold-300);">Pemesanan &amp; Informasi Toko</span>
+          <h2 class="section-title" style="color: #fff; margin-bottom: 12px;">Siap Memesan Kue Favorit Anda?</h2>
+          <p style="color: rgba(243,230,196,0.85); font-size: 0.96rem;">
+            Isi formulir singkat di samping untuk langsung mengirim format pesanan ke WhatsApp admin <strong>Agnes Cake &amp; Bakery</strong>.
+          </p>
+
+          <div class="contact-info-list">
+            <div class="contact-info-item">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e6cf94" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <div>
+                <small style="display:block; color:var(--gold-300); font-size:0.75rem;">WhatsApp / Telepon</small>
+                <strong>0858 1121 3243</strong>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e6cf94" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <div>
+                <small style="display:block; color:var(--gold-300); font-size:0.75rem;">Jam Operasional</small>
+                <strong>Buka Setiap Hari • 07.30 – 21.00 WIB</strong>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e6cf94" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <small style="display:block; color:var(--gold-300); font-size:0.75rem;">Lokasi</small>
+                <strong>Sukabumi, Jawa Barat • Minimal Order H-2</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="order-form-box" id="waOrderForm">
+          <h3 style="font-size: 1.65rem; color: var(--cocoa-950); margin-bottom: 14px;">Form Order Cepat WhatsApp</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="custName">Nama Pemesan</label>
+              <input type="text" id="custName" class="form-control" placeholder="Contoh: Rina" required />
+            </div>
+            <div class="form-group">
+              <label for="custDate">Tanggal Ambil / Kirim (Min. H-2)</label>
+              <input type="date" id="custDate" class="form-control" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="custProduct">Produk Pilihan</label>
+            <input type="text" id="custProduct" class="form-control" placeholder="Contoh: 2 Box Tiger Soes Mix, 1 Tarcis Pandan" required />
+          </div>
+          <div class="form-group">
+            <label for="custNotes">Catatan Tambahan (Ucapan Ultah / Alamat)</label>
+            <textarea id="custNotes" rows="3" class="form-control" placeholder="Tulis catatan atau alamat pengantaran di Sukabumi..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width: 100%; padding: 14px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            Kirim Pesanan ke WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-logo" style="margin-bottom: 14px;">
+            <div class="brand-crest">
+              <svg width="26" height="26" viewBox="0 0 32 32" fill="none">
+                <path d="M16 26V8" stroke="#e6cf94" stroke-width="2" stroke-linecap="round"/>
+                <path d="M16 11C12 10.5 9.5 7.5 10 4.5C13 5 15.5 7.5 16 11Z" fill="#e6cf94"/>
+                <path d="M16 11C20 10.5 22.5 7.5 22 4.5C19 5 16.5 7.5 16 11Z" fill="#d5b467"/>
+                <path d="M16 17C11.5 16.5 8.5 13.5 9 10C12.5 10.5 15.2 13.2 16 17Z" fill="#e6cf94"/>
+                <path d="M16 17C20.5 16.5 23.5 13.5 23 10C19.5 10.5 16.8 13.2 16 17Z" fill="#d5b467"/>
+              </svg>
+            </div>
+            <div class="brand-text-wrap">
+              <span class="brand-name" style="color: var(--gold-200);">Agnes</span>
+              <span class="brand-sub" style="color: var(--gold-400);">Cake &amp; Bakery</span>
+            </div>
+          </div>
+          <p style="font-size: 0.88rem; color: rgba(243,230,196,0.75); max-width: 360px;">
+            Cake &amp; Bakery Sukabumi. Menyajikan aneka Cake Potong, Roti Manis, Roti Sobek, Tiger Soes, Millecrepes, Dessert Box, Kue Ulang Tahun &amp; Pizza Hitz setiap hari pukul 07.30–21.00 WIB.
+          </p>
+        </div>
+
+        <div>
+          <h4 style="font-size: 1.25rem; color: #fff; margin-bottom: 12px;">Navigasi</h4>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 0.88rem;">
+            <li><a href="#menu">Menu Lengkap</a></li>
+            <li><a href="#katalog">14 Poster Katalog</a></li>
+            <li><a href="#tentang">Tentang Agnes Kitchen</a></li>
+            <li><a href="#sosmed">Social Media</a></li>
+            <li><a href="#kontak">Order WhatsApp</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 style="font-size: 1.25rem; color: #fff; margin-bottom: 12px;">Social Media &amp; Kontak</h4>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 0.88rem;">
+            <li>IG: @agnes_cake_and_bakery</li>
+            <li>TikTok: @agneskhitcen01</li>
+            <li>FB: agnes khitcen</li>
+            <li>Threads: @agnes_cake_and_bakery</li>
+            <li>WA: 0858 1121 3243</li>
+            <li>Link: lynk.id/agneskitchen</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="yearNow"></span> Agnes Cake &amp; Bakery Sukabumi. All rights reserved.</span>
+        <span>Minimal Order H-2 • Buka Setiap Hari 07.30 – 21.00 WIB</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-over Order Cart Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop">
+    <div class="cart-drawer">
+      <div style="display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid var(--cream-200); padding-bottom:14px;">
+        <div>
+          <h3 style="font-size:1.6rem; color:var(--cocoa-950);">Daftar Pesanan</h3>
+          <small style="color:var(--text-muted);">Minimal Order H-2 • Kirim ke WhatsApp</small>
+        </div>
+        <button id="closeCartBtn" style="font-size:1.5rem; color:var(--cocoa-900);" aria-label="Tutup">&times;</button>
+      </div>
+
+      <div class="cart-items" id="cartItemsContainer"></div>
+
+      <div style="border-top:1px solid var(--cream-200); padding-top:14px;">
+        <button id="checkoutWaBtn" class="btn-primary" style="width:100%; padding:14px;">
+          Checkout via WhatsApp (0858 1121 3243)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Image Lightbox Modal -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-content">
+      <div class="lightbox-bar">
+        <strong id="lightboxCaption" style="font-size: 0.95rem;">Katalog Agnes Cake &amp; Bakery</strong>
+        <button class="lightbox-close" id="closeLightbox" aria-label="Tutup">&times;</button>
+      </div>
+      <img id="lightboxImg" src="" alt="Preview Katalog" />
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp CTA -->
+  <a href="https://wa.me/6285811213243?text=Halo%20Agnes%20Cake%20%26%20Bakery%2C%20saya%20mau%20order." target="_blank" rel="noopener" class="floating-wa" aria-label="Chat WhatsApp Agnes Cake and Bakery">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    <span>Chat WhatsApp</span>
+  </a>
+
+  <script>
+    // SINGLE PLACE TO MANAGE ALL 16 IMAGE FILENAMES IN assets/agnescake/
+    const ASSET_BASE = 'assets/agnescake/';
+    const ASSETS = {
+      cakePotongTarcis:   ASSET_BASE + 'aneka-cake-potong.jpg',
+      cakePotongBolu:     ASSET_BASE + 'aneka-cake-potong-bolu-rollcake.jpg',
+      rotiManis:          ASSET_BASE + 'aneka-roti-manis.jpg',
+      garlicBread:        ASSET_BASE + 'garlic-cheese-bread-roti-coklat-lumer.jpg',
+      cemilanMini:        ASSET_BASE + 'cemilan-mini.jpg',
+      cemilanBox:         ASSET_BASE + 'cemilan.jpg',
+      dessertBoxBento:    ASSET_BASE + 'dessert-box-bento.jpg',
+      dessertBoxSquare:   ASSET_BASE + 'dessert-box.jpg',
+      dessertCollection:  ASSET_BASE + 'dessert.jpg',
+      kueUlangTahun:      ASSET_BASE + 'kue-ulang-tahun.jpg',
+      millecrepes:        ASSET_BASE + 'millecrepes.jpg',
+      pizzaHitzRoll:      ASSET_BASE + 'pizza-hitz-pizza-roll.jpg',
+      rotiSobek:          ASSET_BASE + 'roti-sobek.jpg',
+      tigerSoes:          ASSET_BASE + 'tiger-soes.jpg',
+      instagramProfile:   ASSET_BASE + 'instagram-profile.jpg',
+      ownerPortrait:      ASSET_BASE + 'owner-agnes-kitchen.jpg'
+    };
+
+    // Sync static images with ASSETS map
+    document.querySelectorAll('[data-asset-key]').forEach(el => {
+      const src = ASSETS[el.dataset.assetKey];
+      if (!src) return;
+      el.dataset.lightbox = src;
+      const img = el.querySelector('img');
+      if (img) img.src = src;
+    });
+    document.getElementById('ownerImg').src = ASSETS.ownerPortrait;
+    document.getElementById('igProfileImg').src = ASSETS.instagramProfile;
+
+    const menuItems = [
+      {
+        id: 'tiger-soes',
+        category: 'cemilan',
+        catLabel: 'Best Seller • Pastry',
+        title: 'Tiger Soes (1 Box Isi 9 Pcs)',
+        img: ASSETS.tigerSoes,
+        badge: 'Best Seller',
+        bestseller: true,
+        variants: ['Tiger Soes Vanilla', 'Tiger Soes Coklat']
+      },
+      {
+        id: 'tarcis-cake-potong',
+        category: 'cake-potong',
+        catLabel: 'Aneka Cake Potong',
+        title: 'Tarcis & Vanila Cake Potong',
+        img: ASSETS.cakePotongTarcis,
+        badge: 'Favorit Acara',
+        variants: ['Tarcis Pandan', 'Tarcis Redvelvet', 'Vanila Cake Seres Keju', 'Tarcis Coklat', 'Vanila Cake Hias', 'Tarcis Vanilla']
+      },
+      {
+        id: 'bolu-rollcake',
+        category: 'cake-potong',
+        catLabel: 'Aneka Cake Potong',
+        title: 'Bolu Jadul & Rollcake',
+        img: ASSETS.cakePotongBolu,
+        badge: 'Klasik Lembut',
+        variants: ['Bolu Jadul Pandan', 'Bolu Jadul Coklat', 'Rollcake Coklat', 'Rollcake Pandan (Pandan Cheese)']
+      },
+      {
+        id: 'aneka-roti-manis',
+        category: 'roti',
+        catLabel: 'Aneka Roti Manis',
+        title: 'Roti Manis & Savoury Buns',
+        img: ASSETS.rotiManis,
+        badge: '10 Varian',
+        variants: ['Roti Manis Blueberry', 'Roti Manis Coklat', 'Roti Manis Keju', 'Roti Manis Kopi', 'Roti Manis Matcha', 'Roti Manis Srikaya', 'Sausage Bund', 'Roti Melonpan', 'Pizza Mini', 'Smoked Beef']
+      },
+      {
+        id: 'garlic-coklat-lumer',
+        category: 'roti',
+        catLabel: 'Signature Bread',
+        title: 'Garlic Cheese Bread & Roti Coklat Lumer',
+        img: ASSETS.garlicBread,
+        badge: 'Signature',
+        variants: ['Korean Garlic Cheese Bread', 'Roti Coklat Lumer']
+      },
+      {
+        id: 'roti-sobek',
+        category: 'roti',
+        catLabel: 'Roti Sobek',
+        title: 'Aneka Roti Sobek Empuk',
+        img: ASSETS.rotiSobek,
+        badge: '4 Varian',
+        variants: ['Roti Sobek Mix', 'Roti Sobek Coklat Keju', 'Roti Sobek Coklat', 'Roti Sobek Keju']
+      },
+      {
+        id: 'cemilan-mini',
+        category: 'cemilan',
+        catLabel: 'Cemilan Mini',
+        title: 'Cemilan Mini & Slice',
+        img: ASSETS.cemilanMini,
+        badge: 'Snack Box',
+        variants: ['Lekker Holland Mini', 'Brownies Mini', 'Pie Brownies Mini', 'Brownies Slice', 'Long Cream Puff']
+      },
+      {
+        id: 'cemilan-box',
+        category: 'cemilan',
+        catLabel: 'Cemilan Box & Loaf',
+        title: 'Aneka Cemilan Panggang & Cake',
+        img: ASSETS.cemilanBox,
+        badge: '9 Varian',
+        variants: ['Pie Brownies', 'Pie Nanas', 'Brownies Panggang', 'Buttercake', 'Banana Milk Crispy', 'Bolu Karamel', 'Lekker Holland', 'Bolu Ketan Keju Lumer', 'Butter Cake']
+      },
+      {
+        id: 'bento-dessert-box',
+        category: 'dessert',
+        catLabel: 'Dessert Box & Bento',
+        title: 'Bento Cake & Mousecake',
+        img: ASSETS.dessertBoxBento,
+        badge: '9 Varian',
+        variants: ['Redvelvet Dessert', 'Blueberry Dessert', 'Coklat Dessert', 'Bento Cake', 'Bento Mousecake Blueberry', 'Bento Mousecake Coklat', 'Matcha Dessert', 'Bento Mousecake Greentea', 'Bento Mousecake Strawberry']
+      },
+      {
+        id: 'square-dessert-box',
+        category: 'dessert',
+        catLabel: 'Dessert Box Square',
+        title: 'Dessert Box Lumer',
+        img: ASSETS.dessertBoxSquare,
+        badge: 'Creamy',
+        variants: ['Milkhbath Creamy', 'Ciscuit', 'Nutella', 'Triple Mousecake', 'Tiramisu Box', 'Kue Milo']
+      },
+      {
+        id: 'dessert-collection',
+        category: 'dessert',
+        catLabel: 'Dessert Premium',
+        title: 'Tiramisusu, Cheesecake & Dubai Dessert',
+        img: ASSETS.dessertCollection,
+        badge: '10 Varian',
+        variants: ['Tiramisusu 6 Layer', 'Japanese Cheese Cake', 'Puding Karamel', 'Burnt Cheese Cake', 'Doble Choco', 'Dubai Dessert', "Devil's Cake", 'Thailand Milk Bun', 'Mousecake Mini', 'Coklat Lava Cake']
+      },
+      {
+        id: 'kue-ulang-tahun',
+        category: 'ultah',
+        catLabel: 'Kue Ulang Tahun',
+        title: 'Birthday Cake Ready Stock',
+        img: ASSETS.kueUlangTahun,
+        badge: 'Ready Stock',
+        variants: ['Matcha Cake', 'Triple Mousecake', 'Rainbow Cake', 'Petite Cake (Size 12)', 'Redvelvet', 'Blackforest Moca Seres (Size 18)']
+      },
+      {
+        id: 'millecrepes',
+        category: 'millecrepes',
+        catLabel: 'Millecrepes',
+        title: 'Millecrepes Berlapis Lembut',
+        img: ASSETS.millecrepes,
+        badge: '5 Rasa',
+        variants: ['Millecrepes Vanilla', 'Millecrepes Coklat', 'Millecrepes Matcha', 'Millecrepes Redvelvet', 'Millecrepes Tiramisu']
+      },
+      {
+        id: 'pizza-hitz-roll',
+        category: 'pizza',
+        catLabel: 'Pizza Series',
+        title: 'Pizza Hitz & Pizza Roll',
+        img: ASSETS.pizzaHitzRoll,
+        badge: 'Savoury Hit',
+        variants: ['Pizza Hitz', 'Pizza Roll']
+      }
+    ];
+
+    const posterList = [
+      { img: ASSETS.cakePotongTarcis,  title: '01. Aneka Cake Potong (Tarcis & Vanila)' },
+      { img: ASSETS.cakePotongBolu,    title: '02. Bolu Jadul & Rollcake' },
+      { img: ASSETS.rotiManis,         title: '03. Aneka Roti Manis' },
+      { img: ASSETS.garlicBread,       title: '04. Garlic Cheese Bread & Coklat Lumer' },
+      { img: ASSETS.cemilanMini,       title: '05. Cemilan Mini & Cream Puff' },
+      { img: ASSETS.cemilanBox,        title: '06. Cemilan Box & Bolu Ketan' },
+      { img: ASSETS.dessertBoxBento,   title: '07. Dessert Box & Bento Mousecake' },
+      { img: ASSETS.dessertBoxSquare,  title: '08. Dessert Box Square Series' },
+      { img: ASSETS.dessertCollection, title: '09. Dessert Collection & Dubai Dessert' },
+      { img: ASSETS.kueUlangTahun,     title: '10. Kue Ulang Tahun Ready Stock' },
+      { img: ASSETS.millecrepes,       title: '11. Millecrepes Series' },
+      { img: ASSETS.pizzaHitzRoll,     title: '12. Pizza Hitz & Pizza Roll' },
+      { img: ASSETS.rotiSobek,         title: '13. Roti Sobek Series' },
+      { img: ASSETS.tigerSoes,         title: '14. Tiger Soes (Best Seller)' }
+    ];
+
+    // Graceful SVG fallback if any image filename doesn't exist yet
+    document.addEventListener('error', (e) => {
+      if (e.target.tagName === 'IMG' && !e.target.dataset.fallbackApplied) {
+        e.target.dataset.fallbackApplied = '1';
+        const label = (e.target.alt || 'Agnes Cake & Bakery').replace(/[<>&"]/g, '');
+        e.target.src = `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(`
+          <svg xmlns="http://www.w3.org/2000/svg" width="600" height="500" viewBox="0 0 600 500">
+            <rect width="600" height="500" fill="#0a3f2b"/>
+            <rect x="24" y="24" width="552" height="452" rx="22" fill="none" stroke="#d5b467" stroke-width="3"/>
+            <text x="300" y="235" text-anchor="middle" fill="#e6cf94" font-family="Georgia, serif" font-size="34" font-weight="bold">Agnes Cake &amp; Bakery</text>
+            <text x="300" y="275" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="18">${label}</text>
+          </svg>
+        `)}`;
+      }
+    }, true);
+
+    const menuGrid = document.getElementById('menuGrid');
+    const posterGallery = document.getElementById('posterGallery');
+    const searchInput = document.getElementById('menuSearch');
+    const categoryTabs = document.getElementById('categoryTabs');
+    let activeCategory = 'all';
+
+    function renderMenu() {
+      const q = searchInput.value.trim().toLowerCase();
+      const filtered = menuItems.filter(item => {
+        const matchCat = activeCategory === 'all' || item.category === activeCategory;
+        const matchQuery = !q ||
+          item.title.toLowerCase().includes(q) ||
+          item.catLabel.toLowerCase().includes(q) ||
+          item.variants.some(v => v.toLowerCase().includes(q));
+        return matchCat && matchQuery;
+      });
+
+      if (!filtered.length) {
+        menuGrid.innerHTML = `
+          <div style="grid-column: 1 / -1; text-align:center; padding: 48px 20px; background:#fff; border-radius:24px; border:1px solid var(--cream-200);">
+            <h3 style="font-size:1.7rem; color:var(--cocoa-950); margin-bottom:6px;">Menu tidak ditemukan</h3>
+            <p style="color:var(--text-muted);">Coba kata kunci lain seperti <em>Tiger Soes</em>, <em>Tarcis</em>, <em>Millecrepes</em>, atau <em>Roti Sobek</em>.</p>
+          </div>`;
+        return;
+      }
+
+      menuGrid.innerHTML = filtered.map(item => `
+        <article class="menu-card">
+          <div class="menu-card-media" data-lightbox="${item.img}" data-caption="${item.title}">
+            <img src="${item.img}" alt="${item.title}" loading="lazy" />
+            <span class="menu-badge ${item.bestseller ? 'bestseller' : ''}">${item.badge}</span>
+            <span class="menu-zoom-hint" title="Perbesar Poster">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </div>
+          <div class="menu-card-body">
+            <span class="menu-cat-label">${item.catLabel}</span>
+            <h3 class="menu-title">${item.title}</h3>
+            <div class="variant-pills">
+              ${item.variants.map(v => `<span class="variant-pill">${v}</span>`).join('')}
+            </div>
+            <div class="menu-card-footer">
+              <button class="add-btn" onclick="addToCart('${item.id}')">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                Tambah ke Pesanan
+              </button>
+              <a class="wa-quick-btn" href="https://wa.me/6285811213243?text=${encodeURIComponent('Halo Agnes Cake & Bakery, saya tertarik memesan ' + item.title)}" target="_blank" rel="noopener" title="Order Langsung via WhatsApp">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function renderPosters() {
+      posterGallery.innerHTML = posterList.map(p => `
+        <div class="poster-card" data-lightbox="${p.img}" data-caption="${p.title}">
+          <img src="${p.img}" alt="${p.title}" loading="lazy" />
+          <div class="poster-caption">
+            <span>${p.title}</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e6cf94" stroke-width="2"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    categoryTabs.addEventListener('click', (e) => {
+      const btn = e.target.closest('.tab-btn');
+      if (!btn) return;
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeCategory = btn.dataset.cat;
+      renderMenu();
+    });
+
+    searchInput.addEventListener('input', renderMenu);
+
+    let cart = [];
+    const cartCountEl = document.getElementById('cartCount');
+    const cartBackdrop = document.getElementById('cartBackdrop');
+    const cartItemsContainer = document.getElementById('cartItemsContainer');
+
+    window.addToCart = function(id) {
+      const item = menuItems.find(m => m.id === id);
+      if (!item) return;
+      const existing = cart.find(c => c.id === id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ id: item.id, title: item.title, qty: 1 });
+      }
+      updateCartUI();
+      cartBackdrop.classList.add('open');
+    };
+
+    window.changeQty = function(id, delta) {
+      const idx = cart.findIndex(c => c.id === id);
+      if (idx === -1) return;
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) cart.splice(idx, 1);
+      updateCartUI();
+    };
+
+    function updateCartUI() {
+      const total = cart.reduce((sum, i) => sum + i.qty, 0);
+      cartCountEl.textContent = total;
+      if (!cart.length) {
+        cartItemsContainer.innerHTML = `<p style="text-align:center; color:var(--text-muted); padding: 40px 10px;">Daftar pesanan masih kosong. Pilih produk dari menu terlebih dahulu.</p>`;
+        return;
+      }
+      cartItemsContainer.innerHTML = cart.map(c => `
+        <div class="cart-item">
+          <div style="font-size:0.88rem; font-weight:700; color:var(--cocoa-950);">${c.title}</div>
+          <div class="qty-controls">
+            <button class="qty-btn" onclick="changeQty('${c.id}', -1)">-</button>
+            <span style="font-weight:700; font-size:0.85rem;">${c.qty}</span>
+            <button class="qty-btn" onclick="changeQty('${c.id}', 1)">+</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    document.getElementById('openCartBtn').addEventListener('click', () => {
+      updateCartUI();
+      cartBackdrop.classList.add('open');
+    });
+    document.getElementById('closeCartBtn').addEventListener('click', () => cartBackdrop.classList.remove('open'));
+    cartBackdrop.addEventListener('click', (e) => {
+      if (e.target === cartBackdrop) cartBackdrop.classList.remove('open');
+    });
+
+    document.getElementById('checkoutWaBtn').addEventListener('click', () => {
+      if (!cart.length) {
+        alert('Silakan tambahkan minimal 1 produk terlebih dahulu.');
+        return;
+      }
+      const listText = cart.map((c, i) => `${i + 1}. ${c.title} (${c.qty}x)`).join('%0A');
+      const msg = `Halo Agnes Cake %26 Bakery, saya ingin memesan:%0A${listText}%0A%0AMohon info ketersediaan & total harganya ya. Terima kasih!`;
+      window.open(`https://wa.me/6285811213243?text=${msg}`, '_blank');
+    });
+
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+
+    document.addEventListener('click', (e) => {
+      const target = e.target.closest('[data-lightbox]');
+      if (!target) return;
+      lightboxImg.src = target.dataset.lightbox;
+      lightboxCaption.textContent = target.dataset.caption || 'Agnes Cake & Bakery';
+      lightbox.classList.add('open');
+    });
+
+    document.getElementById('closeLightbox').addEventListener('click', () => lightbox.classList.remove('open'));
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) lightbox.classList.remove('open');
+    });
+
+    document.getElementById('waOrderForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('custName').value.trim();
+      const date = document.getElementById('custDate').value;
+      const product = document.getElementById('custProduct').value.trim();
+      const notes = document.getElementById('custNotes').value.trim();
+      const text = `Halo Agnes Cake & Bakery,%0A%0ANama: ${encodeURIComponent(name)}%0ATanggal Ambil/Kirim: ${encodeURIComponent(date)}%0APesanan: ${encodeURIComponent(product)}%0ACatatan: ${encodeURIComponent(notes || '-')}%0A%0AMohon konfirmasinya ya, terima kasih!`;
+      window.open(`https://wa.me/6285811213243?text=${text}`, '_blank');
+    });
+
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileNavPanel = document.getElementById('mobileNavPanel');
+    mobileMenuBtn.addEventListener('click', () => mobileNavPanel.classList.toggle('open'));
+    mobileNavPanel.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileNavPanel.classList.remove('open')));
+
+    window.addEventListener('scroll', () => {
+      document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 20);
+    });
+
+    const minDate = new Date();
+    minDate.setDate(minDate.getDate() + 2);
+    document.getElementById('custDate').min = minDate.toISOString().split('T')[0];
+    document.getElementById('custDate').value = minDate.toISOString().split('T')[0];
+    document.getElementById('yearNow').textContent = new Date().getFullYear();
+
+    renderMenu();
+    renderPosters();
+  </script>
+</body>
+</html>
