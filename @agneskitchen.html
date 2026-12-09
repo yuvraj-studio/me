@@ -6,26 +6,6 @@
   <title>Agnes Cake & Bakery | Sukabumi Artisan Cakes, Pastries & Dessert Boxes</title>
   <meta name="description" content="Agnes Cake & Bakery Sukabumi — Aneka Cake Potong, Roti Manis, Roti Sobek, Tiger Soes, Millecrepes, Dessert Box, Kue Ulang Tahun & Pizza Roll. Buka setiap hari 07.30–21.00 WIB. Minimal Order H-2." />
 
-  <!--
-    ASSET FOLDER: assets/agnescake/
-    1.  assets/agnescake/aneka-cake-potong.jpg                  -> Aneka Cake Potong (Tarcis & Vanila Cake)
-    2.  assets/agnescake/aneka-cake-potong-bolu-rollcake.jpg    -> Aneka Cake Potong (Bolu Jadul & Rollcake)
-    3.  assets/agnescake/aneka-roti-manis.jpg                   -> Aneka Roti Manis
-    4.  assets/agnescake/garlic-cheese-bread-roti-coklat-lumer.jpg -> Garlic Cheese Bread & Roti Coklat Lumer
-    5.  assets/agnescake/cemilan-mini.jpg                       -> Cemilan Mini (Lekker Holland Mini, Brownies Mini/Slice, Long Cream Puff)
-    6.  assets/agnescake/cemilan.jpg                            -> Cemilan Box (Pie Brownies, Pie Nanas, Banana Milk Crispy, Bolu Karamel, dll)
-    7.  assets/agnescake/dessert-box-bento.jpg                  -> Dessert Box & Bento Mousecake
-    8.  assets/agnescake/dessert-box.jpg                        -> Dessert Box Square (Milkhbath, Ciscuit, Nutella, Tiramisu, Milo)
-    9.  assets/agnescake/dessert.jpg                            -> Dessert Collection (Tiramisusu 6 Layer, Burnt Cheesecake, Dubai Dessert, dll)
-    10. assets/agnescake/kue-ulang-tahun.jpg                    -> Kue Ulang Tahun Ready Stock
-    11. assets/agnescake/millecrepes.jpg                        -> Millecrepes
-    12. assets/agnescake/pizza-hitz-pizza-roll.jpg              -> Pizza Hitz & Pizza Roll
-    13. assets/agnescake/roti-sobek.jpg                         -> Roti Sobek
-    14. assets/agnescake/tiger-soes.jpg                         -> Tiger Soes (Best Seller - 1 Box Isi 9 Pcs)
-    15. assets/agnescake/instagram-profile.jpg                  -> Instagram Profile (@agnes_cake_and_bakery)
-    16. assets/agnescake/owner-agnes-kitchen.jpg                -> Owner / Founder Portrait (Agnes Kitchen Sukabumi)
-  -->
-
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -165,13 +145,14 @@
       align-items: center;
       justify-content: space-between;
       height: 76px;
-      gap: 20px;
+      gap: 16px;
     }
 
     .brand-logo {
       display: flex;
       align-items: center;
       gap: 12px;
+      flex-shrink: 0;
     }
 
     .brand-crest {
@@ -212,17 +193,18 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 28px;
+      gap: 24px;
       list-style: none;
     }
 
     .nav-links a {
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 600;
       color: var(--cocoa-900);
       position: relative;
       padding: 6px 0;
       transition: color 0.2s ease;
+      white-space: nowrap;
     }
 
     .nav-links a::after {
@@ -248,7 +230,36 @@
     .nav-actions {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
+    }
+
+    /* Language Switcher Pill */
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px;
+      border-radius: 999px;
+      background: var(--cream-100);
+      border: 1px solid var(--cream-200);
+    }
+
+    .lang-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      color: var(--cocoa-800);
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--emerald-900);
+      color: var(--gold-200);
+      box-shadow: 0 4px 10px rgba(10, 63, 43, 0.25);
     }
 
     .cart-trigger {
@@ -256,12 +267,12 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 10px 16px;
+      padding: 9px 14px;
       border-radius: 999px;
       background: var(--cream-100);
       border: 1px solid var(--cream-200);
       color: var(--cocoa-900);
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       font-weight: 700;
       transition: all 0.22s ease;
     }
@@ -272,13 +283,13 @@
     }
 
     .cart-badge {
-      min-width: 22px;
-      height: 22px;
+      min-width: 21px;
+      height: 21px;
       padding: 0 6px;
       border-radius: 999px;
       background: var(--emerald-800);
       color: #fff;
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -289,15 +300,16 @@
       align-items: center;
       justify-content: center;
       gap: 9px;
-      padding: 12px 22px;
+      padding: 11px 20px;
       border-radius: 999px;
       background: linear-gradient(135deg, var(--emerald-800), var(--emerald-950));
       color: var(--gold-200);
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 700;
       border: 1px solid rgba(213, 180, 103, 0.4);
       box-shadow: 0 10px 24px -8px rgba(10, 63, 43, 0.45);
       transition: transform 0.2s ease, box-shadow 0.2s ease;
+      white-space: nowrap;
     }
 
     .btn-primary:hover {
@@ -880,7 +892,7 @@
 
     .founder-media-grid {
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
+      grid-template-columns: 1.05fr 0.95fr;
       gap: 14px;
       align-items: stretch;
     }
@@ -890,7 +902,8 @@
       overflow: hidden;
       background: var(--cream-100);
       position: relative;
-      min-height: 290px;
+      min-height: 310px;
+      cursor: pointer;
     }
 
     .founder-photo-wrap img {
@@ -899,31 +912,90 @@
       object-fit: cover;
     }
 
-    .ig-proof-wrap {
+    .ig-profile-card {
       border-radius: var(--radius-lg);
-      overflow: hidden;
-      background: #0d0f12;
-      border: 1px solid rgba(213, 180, 103, 0.35);
+      background: linear-gradient(155deg, #111418 0%, #171c22 100%);
+      border: 1px solid rgba(213, 180, 103, 0.38);
+      padding: 20px 18px;
+      color: #f9fafb;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      padding: 12px;
+      gap: 14px;
+    }
+
+    .ig-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .ig-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      padding: 2px;
+      background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af);
+      flex-shrink: 0;
+    }
+
+    .ig-avatar-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: var(--emerald-900);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 700;
+      color: var(--gold-200);
+      font-size: 1.05rem;
+    }
+
+    .ig-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 12px;
+      padding: 10px 8px;
+      text-align: center;
+    }
+
+    .ig-stats strong {
+      display: block;
+      font-size: 0.92rem;
       color: #fff;
     }
 
-    .ig-proof-wrap img {
-      width: 100%;
-      border-radius: 12px;
-      object-fit: cover;
+    .ig-stats span {
+      font-size: 0.68rem;
+      color: #9ca3af;
     }
 
-    .ig-proof-footer {
-      padding-top: 10px;
+    .ig-bio {
       font-size: 0.78rem;
-      color: var(--gold-200);
-      display: flex;
+      line-height: 1.55;
+      color: #e5e7eb;
+    }
+
+    .ig-bio strong {
+      color: var(--gold-300);
+    }
+
+    .ig-cta-btn {
+      display: inline-flex;
       align-items: center;
-      justify-content: space-between;
+      justify-content: center;
+      gap: 7px;
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af);
+      color: #fff;
+      font-size: 0.8rem;
+      font-weight: 700;
     }
 
     .story-points {
@@ -1272,6 +1344,15 @@
       border-bottom: 1px dashed var(--cream-200);
     }
 
+    @media (max-width: 1100px) {
+      .nav-links {
+        display: none;
+      }
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+    }
+
     @media (max-width: 1024px) {
       .hero-grid,
       .story-grid,
@@ -1284,12 +1365,9 @@
     }
 
     @media (max-width: 768px) {
-      .nav-links,
-      .nav-actions .btn-primary {
+      .nav-actions .btn-primary,
+      .cart-trigger span.cart-label {
         display: none;
-      }
-      .mobile-menu-btn {
-        display: inline-flex;
       }
       .hero-metrics {
         grid-template-columns: 1fr;
@@ -1321,15 +1399,15 @@
     <div class="top-bar-inner">
       <span class="top-bar-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-        Cake &amp; Bakery Sukabumi
+        <span data-i18n="topLocation">Cake &amp; Bakery Sukabumi</span>
       </span>
       <span class="top-bar-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-        Buka Setiap Hari • 07.30 – 21.00 WIB
+        <span data-i18n="topHours">Buka Setiap Hari • 07.30 – 21.00 WIB</span>
       </span>
       <span class="top-bar-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-        Minimal Order H-2 • Order via WhatsApp 0858 1121 3243
+        <span data-i18n="topOrder">Minimal Order H-2 • Order via WhatsApp 0858 1121 3243</span>
       </span>
     </div>
   </div>
@@ -1356,27 +1434,33 @@
       </a>
 
       <ul class="nav-links">
-        <li><a href="#menu">Menu Produk</a></li>
-        <li><a href="#katalog">Katalog Poster</a></li>
-        <li><a href="#tentang">Tentang Kami</a></li>
-        <li><a href="#sosmed">Social Media</a></li>
-        <li><a href="#kontak">Order &amp; Kontak</a></li>
+        <li><a href="#menu" data-i18n="navMenu">Menu Produk</a></li>
+        <li><a href="#katalog" data-i18n="navCatalog">Katalog Poster</a></li>
+        <li><a href="#tentang" data-i18n="navAbout">Tentang Kami</a></li>
+        <li><a href="#sosmed" data-i18n="navSocial">Social Media</a></li>
+        <li><a href="#kontak" data-i18n="navContact">Order &amp; Kontak</a></li>
       </ul>
 
       <div class="nav-actions">
-        <button class="cart-trigger" id="openCartBtn" aria-label="Buka Daftar Pesanan">
+        <!-- Language Switcher (ID / EN) -->
+        <div class="lang-switch" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" data-set-lang="id" title="Bahasa Indonesia">🇮🇩 ID</button>
+          <button type="button" class="lang-btn" data-set-lang="en" title="English">🇬🇧 EN</button>
+        </div>
+
+        <button class="cart-trigger" id="openCartBtn" aria-label="Order Cart">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
             <line x1="3" y1="6" x2="21" y2="6"/>
             <path d="M16 10a4 4 0 0 1-8 0"/>
           </svg>
-          <span>Pesanan</span>
+          <span class="cart-label" data-i18n="navCart">Pesanan</span>
           <span class="cart-badge" id="cartCount">0</span>
         </button>
 
         <a href="https://wa.me/6285811213243?text=Halo%20Agnes%20Cake%20%26%20Bakery%2C%20saya%20ingin%20tanya%20katalog%20dan%20pemesanan." target="_blank" rel="noopener" class="btn-primary">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-          Order WhatsApp
+          <span data-i18n="navOrderWa">Order WhatsApp</span>
         </a>
 
         <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
@@ -1388,11 +1472,11 @@
     </div>
 
     <div class="mobile-nav-panel" id="mobileNavPanel">
-      <a href="#menu">Menu Produk</a>
-      <a href="#katalog">Katalog Poster</a>
-      <a href="#tentang">Tentang Kami</a>
-      <a href="#sosmed">Social Media</a>
-      <a href="#kontak">Order &amp; Kontak</a>
+      <a href="#menu" data-i18n="navMenu">Menu Produk</a>
+      <a href="#katalog" data-i18n="navCatalog">Katalog Poster</a>
+      <a href="#tentang" data-i18n="navAbout">Tentang Kami</a>
+      <a href="#sosmed" data-i18n="navSocial">Social Media</a>
+      <a href="#kontak" data-i18n="navContact">Order &amp; Kontak</a>
     </div>
   </header>
 
@@ -1402,21 +1486,21 @@
       <div>
         <div class="hero-pill">
           <span class="hero-pill-dot"></span>
-          <span>Sukabumi Favorite Bakery • Buka Setiap Hari 07.30–21.00 WIB</span>
+          <span data-i18n="heroPill">Sukabumi Favorite Bakery • Buka Setiap Hari 07.30–21.00 WIB</span>
         </div>
 
-        <h1 class="hero-title">
+        <h1 class="hero-title" data-i18n-html="heroTitle">
           Kue Lembut, <span>Roti Hangat</span> &amp; Dessert Istimewa Setiap Hari.
         </h1>
 
-        <p class="hero-desc">
+        <p class="hero-desc" data-i18n-html="heroDesc">
           Selamat datang di <strong>Agnes Cake &amp; Bakery</strong>. Dari <em>Tiger Soes</em> isi lumer yang menjadi Best Seller, <em>Garlic Cheese Bread</em>, <em>Millecrepes</em> berlapis lembut, hingga <em>Kue Ulang Tahun Ready Stock</em> &amp; aneka <em>Dessert Box</em> — semua dibuat fresh dengan bahan pilihan di Sukabumi.
         </p>
 
         <div class="hero-cta-row">
           <a href="#menu" class="btn-gold">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-            Jelajahi Semua Menu
+            <span data-i18n="heroBtnMenu">Jelajahi Semua Menu</span>
           </a>
           <a href="https://lynk.id/agneskitchen" target="_blank" rel="noopener" class="btn-outline">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
@@ -1427,15 +1511,15 @@
         <div class="hero-metrics">
           <div class="metric-card">
             <div class="metric-val">6.797+</div>
-            <div class="metric-label">Followers Instagram Aktif</div>
+            <div class="metric-label" data-i18n="metric1">Followers Instagram Aktif</div>
           </div>
           <div class="metric-card">
-            <div class="metric-val">60+ Varian</div>
-            <div class="metric-label">Cake, Roti, Dessert &amp; Pastry</div>
+            <div class="metric-val" data-i18n="metric2Val">60+ Varian</div>
+            <div class="metric-label" data-i18n="metric2">Cake, Roti, Dessert &amp; Pastry</div>
           </div>
           <div class="metric-card">
             <div class="metric-val">H-2</div>
-            <div class="metric-label">Minimal Pre-Order Fresh</div>
+            <div class="metric-label" data-i18n="metric3">Minimal Pre-Order Fresh</div>
           </div>
         </div>
       </div>
@@ -1444,38 +1528,38 @@
       <div class="hero-showcase">
         <div class="floating-bestseller">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-          Best Seller: Tiger Soes
+          <span>Best Seller: Tiger Soes</span>
         </div>
         <div class="hero-showcase-col">
-          <div class="showcase-frame" data-asset-key="tigerSoes" data-caption="Tiger Soes Vanilla & Coklat (1 Box Isi 9 Pcs)">
-            <img src="assets/agnescake/tiger-soes.jpg" alt="Tiger Soes Agnes Cake and Bakery" />
+          <div class="showcase-frame" data-lightbox="assets/agnescake/Tiger Soes.jpeg" data-caption="Tiger Soes Vanilla & Coklat (1 Box Isi 9 Pcs)">
+            <img src="assets/agnescake/Tiger Soes.jpeg" alt="Tiger Soes Agnes Cake and Bakery" />
             <div class="showcase-tag">
-              <span>Tiger Soes • 9 Pcs/Box</span>
-              <span>Lihat &rarr;</span>
+              <span data-i18n="tagTiger">Tiger Soes • 9 Pcs/Box</span>
+              <span data-i18n="viewArrow">Lihat &rarr;</span>
             </div>
           </div>
-          <div class="showcase-frame" data-asset-key="millecrepes" data-caption="Aneka Millecrepes — Vanilla, Coklat, Matcha, Redvelvet, Tiramisu">
-            <img src="assets/agnescake/millecrepes.jpg" alt="Millecrepes Agnes Cake and Bakery" />
+          <div class="showcase-frame" data-lightbox="assets/agnescake/Millecrepes.jpeg" data-caption="Aneka Millecrepes — Vanilla, Coklat, Matcha, Redvelvet, Tiramisu">
+            <img src="assets/agnescake/Millecrepes.jpeg" alt="Millecrepes Agnes Cake and Bakery" />
             <div class="showcase-tag">
               <span>Millecrepes Series</span>
-              <span>Lihat &rarr;</span>
+              <span data-i18n="viewArrow">Lihat &rarr;</span>
             </div>
           </div>
         </div>
 
         <div class="hero-showcase-col offset">
-          <div class="showcase-frame" data-asset-key="garlicBread" data-caption="Garlic Cheese Bread & Roti Coklat Lumer">
-            <img src="assets/agnescake/garlic-cheese-bread-roti-coklat-lumer.jpg" alt="Garlic Cheese Bread dan Roti Coklat Lumer" />
+          <div class="showcase-frame" data-lightbox="assets/agnescake/Best Seller Roti.jpeg" data-caption="Garlic Cheese Bread & Roti Coklat Lumer">
+            <img src="assets/agnescake/Best Seller Roti.jpeg" alt="Garlic Cheese Bread dan Roti Coklat Lumer" />
             <div class="showcase-tag">
               <span>Garlic Cheese Bread</span>
-              <span>Lihat &rarr;</span>
+              <span data-i18n="viewArrow">Lihat &rarr;</span>
             </div>
           </div>
-          <div class="showcase-frame" data-asset-key="kueUlangTahun" data-caption="Kue Ulang Tahun Ready Stock">
-            <img src="assets/agnescake/kue-ulang-tahun.jpg" alt="Kue Ulang Tahun Ready Stock" />
+          <div class="showcase-frame" data-lightbox="assets/agnescake/Kue Ulangtahun Ready Stok.jpeg" data-caption="Kue Ulang Tahun Ready Stock">
+            <img src="assets/agnescake/Kue Ulangtahun Ready Stok.jpeg" alt="Kue Ulang Tahun Ready Stock" />
             <div class="showcase-tag">
-              <span>Kue Ulang Tahun</span>
-              <span>Lihat &rarr;</span>
+              <span data-i18n="tagBirthday">Kue Ulang Tahun</span>
+              <span data-i18n="viewArrow">Lihat &rarr;</span>
             </div>
           </div>
         </div>
@@ -1489,10 +1573,10 @@
       <div class="section-header">
         <span class="section-eyebrow">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2l3 7h7l-5.5 4.2L18.5 21 12 16.8 5.5 21l2-7.8L2 9h7l3-7z"/></svg>
-          Katalog Menu Lengkap
+          <span data-i18n="menuEyebrow">Katalog Menu Lengkap</span>
         </span>
-        <h2 class="section-title">Pilihan Spesial Agnes Cake &amp; Bakery</h2>
-        <p class="section-subtitle">
+        <h2 class="section-title" data-i18n="menuTitle">Pilihan Spesial Agnes Cake &amp; Bakery</h2>
+        <p class="section-subtitle" data-i18n="menuSubtitle">
           Cari menu favorit Anda, klik gambar untuk melihat poster katalog asli, atau tambahkan ke daftar pesanan untuk langsung dikirim ke WhatsApp kami.
         </p>
       </div>
@@ -1504,14 +1588,14 @@
         </div>
 
         <div class="category-tabs" id="categoryTabs">
-          <button class="tab-btn active" data-cat="all">Semua Menu</button>
-          <button class="tab-btn" data-cat="cake-potong">Cake Potong &amp; Bolu</button>
-          <button class="tab-btn" data-cat="roti">Roti Manis &amp; Sobek</button>
-          <button class="tab-btn" data-cat="cemilan">Cemilan &amp; Tiger Soes</button>
-          <button class="tab-btn" data-cat="dessert">Dessert &amp; Bento</button>
-          <button class="tab-btn" data-cat="ultah">Kue Ulang Tahun</button>
+          <button class="tab-btn active" data-cat="all" data-i18n="tabAll">Semua Menu</button>
+          <button class="tab-btn" data-cat="cake-potong" data-i18n="tabCakePotong">Cake Potong &amp; Bolu</button>
+          <button class="tab-btn" data-cat="roti" data-i18n="tabRoti">Roti Manis &amp; Sobek</button>
+          <button class="tab-btn" data-cat="cemilan" data-i18n="tabCemilan">Cemilan &amp; Tiger Soes</button>
+          <button class="tab-btn" data-cat="dessert" data-i18n="tabDessert">Dessert &amp; Bento</button>
+          <button class="tab-btn" data-cat="ultah" data-i18n="tabUltah">Kue Ulang Tahun</button>
           <button class="tab-btn" data-cat="millecrepes">Millecrepes</button>
-          <button class="tab-btn" data-cat="pizza">Pizza Hitz &amp; Roll</button>
+          <button class="tab-btn" data-cat="pizza" data-i18n="tabPizza">Pizza Hitz &amp; Roll</button>
         </div>
       </div>
 
@@ -1525,10 +1609,10 @@
       <div class="section-header">
         <span class="section-eyebrow">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-          Official Product Catalog
+          <span data-i18n="catalogEyebrow">Official Product Catalog</span>
         </span>
-        <h2 class="section-title">Galeri 14 Poster Katalog Resmi</h2>
-        <p class="section-subtitle">
+        <h2 class="section-title" data-i18n="catalogTitle">Galeri 14 Poster Katalog Resmi</h2>
+        <p class="section-subtitle" data-i18n="catalogSubtitle">
           Seluruh foto produk asli dari Agnes Cake &amp; Bakery. Klik poster mana saja untuk memperbesar tampilan detail varian produk.
         </p>
       </div>
@@ -1537,20 +1621,47 @@
     </div>
   </section>
 
-  <!-- About Founder & Community Proof -->
+  <!-- About Brand & Instagram Community Card -->
   <section class="section" id="tentang">
     <div class="container story-grid">
       <div class="founder-card">
         <div class="founder-media-grid">
-          <div class="founder-photo-wrap">
-            <img id="ownerImg" src="assets/agnescake/owner-agnes-kitchen.jpg" alt="Owner Agnes Cake and Bakery Sukabumi" />
+          <div class="founder-photo-wrap" data-lightbox="assets/agnescake/Dessert.jpeg" data-caption="Koleksi Dessert Premium Agnes Cake & Bakery">
+            <img src="assets/agnescake/Dessert.jpeg" alt="Koleksi Dessert Agnes Cake and Bakery Sukabumi" />
           </div>
-          <div class="ig-proof-wrap">
-            <img id="igProfileImg" src="assets/agnescake/instagram-profile.jpg" alt="Profil Instagram @agnes_cake_and_bakery" />
-            <div class="ig-proof-footer">
-              <span>@agnes_cake_and_bakery</span>
-              <a href="https://instagram.com/agnes_cake_and_bakery" target="_blank" rel="noopener" style="text-decoration: underline;">Kunjungi IG</a>
+
+          <div class="ig-profile-card">
+            <div>
+              <div class="ig-head" style="margin-bottom: 14px;">
+                <div class="ig-avatar">
+                  <div class="ig-avatar-inner">A</div>
+                </div>
+                <div>
+                  <strong style="display:block; font-size:0.88rem; color:#fff;">agnes_cake_and_bakery</strong>
+                  <small style="color:#9ca3af; font-size:0.74rem;">Cake &amp; bakery Sukabumi</small>
+                </div>
+              </div>
+
+              <div class="ig-stats" style="margin-bottom: 14px;">
+                <div><strong>588</strong><span data-i18n="igPosts">posts</span></div>
+                <div><strong>6,797</strong><span data-i18n="igFollowers">followers</span></div>
+                <div><strong>1,919</strong><span data-i18n="igFollowing">following</span></div>
+              </div>
+
+              <div class="ig-bio">
+                <div style="color:#9ca3af; font-size:0.72rem; margin-bottom:4px;">Entrepreneur</div>
+                <strong data-i18n="igOpen">Buka Setiap Hari</strong><br />
+                ⏱ 07.30-21.00 <em>WIB</em><br />
+                📝 <em data-i18n="igMinOrder">Minimal Order H-2</em><br />
+                📩 <em data-i18n="igOrderWa">Order Via Whatsapp</em><br />
+                🔗 <a href="https://lynk.id/agneskitchen" target="_blank" rel="noopener" style="color:#93c5fd;">lynk.id/agneskitchen</a>
+              </div>
             </div>
+
+            <a href="https://instagram.com/agnes_cake_and_bakery" target="_blank" rel="noopener" class="ig-cta-btn">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <span data-i18n="igFollowBtn">Follow di Instagram</span>
+            </a>
           </div>
         </div>
       </div>
@@ -1560,8 +1671,8 @@
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
           Agnes Kitchen • Sukabumi
         </span>
-        <h2 class="section-title">Dibuat dengan Cinta, Bahan Premium &amp; Standar Higienis</h2>
-        <p class="section-subtitle" style="margin-bottom: 14px;">
+        <h2 class="section-title" data-i18n="aboutTitle">Dibuat dengan Cinta, Bahan Premium &amp; Standar Higienis</h2>
+        <p class="section-subtitle" style="margin-bottom: 14px;" data-i18n-html="aboutDesc">
           Berawal dari dapur rumahan di Sukabumi hingga dipercaya oleh ribuan pelanggan setia, <strong>Agnes Cake &amp; Bakery</strong> menghadirkan roti, kue potong, dessert box, hingga kue ulang tahun dengan cita rasa autentik yang selalu konsisten.
         </p>
 
@@ -1571,7 +1682,7 @@
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
             </div>
             <div>
-              <strong style="display:block; font-size:0.95rem;">Buka Setiap Hari</strong>
+              <strong style="display:block; font-size:0.95rem;" data-i18n="pt1Title">Buka Setiap Hari</strong>
               <span style="font-size:0.82rem; color:var(--text-muted);">07.30 – 21.00 WIB</span>
             </div>
           </div>
@@ -1581,8 +1692,8 @@
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/></svg>
             </div>
             <div>
-              <strong style="display:block; font-size:0.95rem;">Minimal Order H-2</strong>
-              <span style="font-size:0.82rem; color:var(--text-muted);">Freshly baked by order</span>
+              <strong style="display:block; font-size:0.95rem;" data-i18n="pt2Title">Minimal Order H-2</strong>
+              <span style="font-size:0.82rem; color:var(--text-muted);" data-i18n="pt2Sub">Freshly baked by order</span>
             </div>
           </div>
 
@@ -1591,7 +1702,7 @@
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.2L18.5 21 12 16.8 5.5 21l2-7.8L2 9h7l3-7z"/></svg>
             </div>
             <div>
-              <strong style="display:block; font-size:0.95rem;">Ready Stock Tart</strong>
+              <strong style="display:block; font-size:0.95rem;" data-i18n="pt3Title">Ready Stock Tart</strong>
               <span style="font-size:0.82rem; color:var(--text-muted);">Matcha, Redvelvet, Blackforest</span>
             </div>
           </div>
@@ -1601,14 +1712,14 @@
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
             </div>
             <div>
-              <strong style="display:block; font-size:0.95rem;">Sukabumi Area</strong>
-              <span style="font-size:0.82rem; color:var(--text-muted);">Pickup &amp; delivery tersedia</span>
+              <strong style="display:block; font-size:0.95rem;" data-i18n="pt4Title">Sukabumi Area</strong>
+              <span style="font-size:0.82rem; color:var(--text-muted);" data-i18n="pt4Sub">Pickup &amp; delivery tersedia</span>
             </div>
           </div>
         </div>
 
         <a href="#kontak" class="btn-primary">
-          Pesan Sekarang via WhatsApp
+          <span data-i18n="aboutCta">Pesan Sekarang via WhatsApp</span>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
         </a>
       </div>
@@ -1621,10 +1732,10 @@
       <div class="section-header">
         <span class="section-eyebrow">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
-          Terhubung Bersama Kami
+          <span data-i18n="socialEyebrow">Terhubung Bersama Kami</span>
         </span>
-        <h2 class="section-title">Official Social Media &amp; Link Hub</h2>
-        <p class="section-subtitle">
+        <h2 class="section-title" data-i18n="socialTitle">Official Social Media &amp; Link Hub</h2>
+        <p class="section-subtitle" data-i18n="socialSubtitle">
           Ikuti update menu terbaru, promo harian, serta behind-the-scenes baking kami di seluruh kanal resmi Agnes Cake &amp; Bakery.
         </p>
       </div>
@@ -1675,7 +1786,7 @@
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
           </div>
           <div class="social-meta">
-            <small>WhatsApp Order</small>
+            <small data-i18n="waLabel">WhatsApp Order</small>
             <strong>0858 1121 3243</strong>
           </div>
         </a>
@@ -1685,7 +1796,7 @@
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
           </div>
           <div class="social-meta">
-            <small>Official Bio Link</small>
+            <small data-i18n="linkLabel">Official Bio Link</small>
             <strong>lynk.id/agneskitchen</strong>
           </div>
         </a>
@@ -1694,9 +1805,9 @@
       <!-- Contact & Quick Pre-Order Panel -->
       <div class="contact-panel" id="kontak">
         <div>
-          <span class="section-eyebrow" style="color: var(--gold-300);">Pemesanan &amp; Informasi Toko</span>
-          <h2 class="section-title" style="color: #fff; margin-bottom: 12px;">Siap Memesan Kue Favorit Anda?</h2>
-          <p style="color: rgba(243,230,196,0.85); font-size: 0.96rem;">
+          <span class="section-eyebrow" style="color: var(--gold-300);" data-i18n="contactEyebrow">Pemesanan &amp; Informasi Toko</span>
+          <h2 class="section-title" style="color: #fff; margin-bottom: 12px;" data-i18n="contactTitle">Siap Memesan Kue Favorit Anda?</h2>
+          <p style="color: rgba(243,230,196,0.85); font-size: 0.96rem;" data-i18n-html="contactDesc">
             Isi formulir singkat di samping untuk langsung mengirim format pesanan ke WhatsApp admin <strong>Agnes Cake &amp; Bakery</strong>.
           </p>
 
@@ -1704,7 +1815,7 @@
             <div class="contact-info-item">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e6cf94" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
               <div>
-                <small style="display:block; color:var(--gold-300); font-size:0.75rem;">WhatsApp / Telepon</small>
+                <small style="display:block; color:var(--gold-300); font-size:0.75rem;" data-i18n="infoPhoneLabel">WhatsApp / Telepon</small>
                 <strong>0858 1121 3243</strong>
               </div>
             </div>
@@ -1712,44 +1823,44 @@
             <div class="contact-info-item">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e6cf94" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
               <div>
-                <small style="display:block; color:var(--gold-300); font-size:0.75rem;">Jam Operasional</small>
-                <strong>Buka Setiap Hari • 07.30 – 21.00 WIB</strong>
+                <small style="display:block; color:var(--gold-300); font-size:0.75rem;" data-i18n="infoHoursLabel">Jam Operasional</small>
+                <strong data-i18n="infoHoursVal">Buka Setiap Hari • 07.30 – 21.00 WIB</strong>
               </div>
             </div>
 
             <div class="contact-info-item">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e6cf94" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
               <div>
-                <small style="display:block; color:var(--gold-300); font-size:0.75rem;">Lokasi</small>
-                <strong>Sukabumi, Jawa Barat • Minimal Order H-2</strong>
+                <small style="display:block; color:var(--gold-300); font-size:0.75rem;" data-i18n="infoLocLabel">Lokasi</small>
+                <strong data-i18n="infoLocVal">Sukabumi, Jawa Barat • Minimal Order H-2</strong>
               </div>
             </div>
           </div>
         </div>
 
         <form class="order-form-box" id="waOrderForm">
-          <h3 style="font-size: 1.65rem; color: var(--cocoa-950); margin-bottom: 14px;">Form Order Cepat WhatsApp</h3>
+          <h3 style="font-size: 1.65rem; color: var(--cocoa-950); margin-bottom: 14px;" data-i18n="formTitle">Form Order Cepat WhatsApp</h3>
           <div class="form-row">
             <div class="form-group">
-              <label for="custName">Nama Pemesan</label>
+              <label for="custName" data-i18n="formNameLabel">Nama Pemesan</label>
               <input type="text" id="custName" class="form-control" placeholder="Contoh: Rina" required />
             </div>
             <div class="form-group">
-              <label for="custDate">Tanggal Ambil / Kirim (Min. H-2)</label>
+              <label for="custDate" data-i18n="formDateLabel">Tanggal Ambil / Kirim (Min. H-2)</label>
               <input type="date" id="custDate" class="form-control" required />
             </div>
           </div>
           <div class="form-group">
-            <label for="custProduct">Produk Pilihan</label>
+            <label for="custProduct" data-i18n="formProductLabel">Produk Pilihan</label>
             <input type="text" id="custProduct" class="form-control" placeholder="Contoh: 2 Box Tiger Soes Mix, 1 Tarcis Pandan" required />
           </div>
           <div class="form-group">
-            <label for="custNotes">Catatan Tambahan (Ucapan Ultah / Alamat)</label>
+            <label for="custNotes" data-i18n="formNotesLabel">Catatan Tambahan (Ucapan Ultah / Alamat)</label>
             <textarea id="custNotes" rows="3" class="form-control" placeholder="Tulis catatan atau alamat pengantaran di Sukabumi..."></textarea>
           </div>
           <button type="submit" class="btn-primary" style="width: 100%; padding: 14px;">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-            Kirim Pesanan ke WhatsApp
+            <span data-i18n="formSubmitBtn">Kirim Pesanan ke WhatsApp</span>
           </button>
         </form>
       </div>
@@ -1776,24 +1887,24 @@
               <span class="brand-sub" style="color: var(--gold-400);">Cake &amp; Bakery</span>
             </div>
           </div>
-          <p style="font-size: 0.88rem; color: rgba(243,230,196,0.75); max-width: 360px;">
+          <p style="font-size: 0.88rem; color: rgba(243,230,196,0.75); max-width: 360px;" data-i18n="footerDesc">
             Cake &amp; Bakery Sukabumi. Menyajikan aneka Cake Potong, Roti Manis, Roti Sobek, Tiger Soes, Millecrepes, Dessert Box, Kue Ulang Tahun &amp; Pizza Hitz setiap hari pukul 07.30–21.00 WIB.
           </p>
         </div>
 
         <div>
-          <h4 style="font-size: 1.25rem; color: #fff; margin-bottom: 12px;">Navigasi</h4>
+          <h4 style="font-size: 1.25rem; color: #fff; margin-bottom: 12px;" data-i18n="footerNavTitle">Navigasi</h4>
           <ul style="list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 0.88rem;">
-            <li><a href="#menu">Menu Lengkap</a></li>
-            <li><a href="#katalog">14 Poster Katalog</a></li>
-            <li><a href="#tentang">Tentang Agnes Kitchen</a></li>
-            <li><a href="#sosmed">Social Media</a></li>
-            <li><a href="#kontak">Order WhatsApp</a></li>
+            <li><a href="#menu" data-i18n="navMenu">Menu Lengkap</a></li>
+            <li><a href="#katalog" data-i18n="navCatalog">14 Poster Katalog</a></li>
+            <li><a href="#tentang" data-i18n="navAbout">Tentang Agnes Kitchen</a></li>
+            <li><a href="#sosmed" data-i18n="navSocial">Social Media</a></li>
+            <li><a href="#kontak" data-i18n="navContact">Order WhatsApp</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 style="font-size: 1.25rem; color: #fff; margin-bottom: 12px;">Social Media &amp; Kontak</h4>
+          <h4 style="font-size: 1.25rem; color: #fff; margin-bottom: 12px;" data-i18n="footerContactTitle">Social Media &amp; Kontak</h4>
           <ul style="list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 0.88rem;">
             <li>IG: @agnes_cake_and_bakery</li>
             <li>TikTok: @agneskhitcen01</li>
@@ -1807,7 +1918,7 @@
 
       <div class="footer-bottom">
         <span>&copy; <span id="yearNow"></span> Agnes Cake &amp; Bakery Sukabumi. All rights reserved.</span>
-        <span>Minimal Order H-2 • Buka Setiap Hari 07.30 – 21.00 WIB</span>
+        <span data-i18n="footerNote">Minimal Order H-2 • Buka Setiap Hari 07.30 – 21.00 WIB</span>
       </div>
     </div>
   </footer>
@@ -1817,16 +1928,16 @@
     <div class="cart-drawer">
       <div style="display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid var(--cream-200); padding-bottom:14px;">
         <div>
-          <h3 style="font-size:1.6rem; color:var(--cocoa-950);">Daftar Pesanan</h3>
-          <small style="color:var(--text-muted);">Minimal Order H-2 • Kirim ke WhatsApp</small>
+          <h3 style="font-size:1.6rem; color:var(--cocoa-950);" data-i18n="cartTitle">Daftar Pesanan</h3>
+          <small style="color:var(--text-muted);" data-i18n="cartSub">Minimal Order H-2 • Kirim ke WhatsApp</small>
         </div>
-        <button id="closeCartBtn" style="font-size:1.5rem; color:var(--cocoa-900);" aria-label="Tutup">&times;</button>
+        <button id="closeCartBtn" style="font-size:1.5rem; color:var(--cocoa-900);" aria-label="Close">&times;</button>
       </div>
 
       <div class="cart-items" id="cartItemsContainer"></div>
 
       <div style="border-top:1px solid var(--cream-200); padding-top:14px;">
-        <button id="checkoutWaBtn" class="btn-primary" style="width:100%; padding:14px;">
+        <button id="checkoutWaBtn" class="btn-primary" style="width:100%; padding:14px;" data-i18n="cartCheckout">
           Checkout via WhatsApp (0858 1121 3243)
         </button>
       </div>
@@ -1838,7 +1949,7 @@
     <div class="lightbox-content">
       <div class="lightbox-bar">
         <strong id="lightboxCaption" style="font-size: 0.95rem;">Katalog Agnes Cake &amp; Bakery</strong>
-        <button class="lightbox-close" id="closeLightbox" aria-label="Tutup">&times;</button>
+        <button class="lightbox-close" id="closeLightbox" aria-label="Close">&times;</button>
       </div>
       <img id="lightboxImg" src="" alt="Preview Katalog" />
     </div>
@@ -1847,218 +1958,408 @@
   <!-- Floating WhatsApp CTA -->
   <a href="https://wa.me/6285811213243?text=Halo%20Agnes%20Cake%20%26%20Bakery%2C%20saya%20mau%20order." target="_blank" rel="noopener" class="floating-wa" aria-label="Chat WhatsApp Agnes Cake and Bakery">
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-    <span>Chat WhatsApp</span>
+    <span data-i18n="floatingWa">Chat WhatsApp</span>
   </a>
 
   <script>
-    // SINGLE PLACE TO MANAGE ALL 16 IMAGE FILENAMES IN assets/agnescake/
-    const ASSET_BASE = 'assets/agnescake/';
+    // EXACT 14 FILENAMES IN assets/agnescake/
     const ASSETS = {
-      cakePotongTarcis:   ASSET_BASE + 'aneka-cake-potong.jpg',
-      cakePotongBolu:     ASSET_BASE + 'aneka-cake-potong-bolu-rollcake.jpg',
-      rotiManis:          ASSET_BASE + 'aneka-roti-manis.jpg',
-      garlicBread:        ASSET_BASE + 'garlic-cheese-bread-roti-coklat-lumer.jpg',
-      cemilanMini:        ASSET_BASE + 'cemilan-mini.jpg',
-      cemilanBox:         ASSET_BASE + 'cemilan.jpg',
-      dessertBoxBento:    ASSET_BASE + 'dessert-box-bento.jpg',
-      dessertBoxSquare:   ASSET_BASE + 'dessert-box.jpg',
-      dessertCollection:  ASSET_BASE + 'dessert.jpg',
-      kueUlangTahun:      ASSET_BASE + 'kue-ulang-tahun.jpg',
-      millecrepes:        ASSET_BASE + 'millecrepes.jpg',
-      pizzaHitzRoll:      ASSET_BASE + 'pizza-hitz-pizza-roll.jpg',
-      rotiSobek:          ASSET_BASE + 'roti-sobek.jpg',
-      tigerSoes:          ASSET_BASE + 'tiger-soes.jpg',
-      instagramProfile:   ASSET_BASE + 'instagram-profile.jpg',
-      ownerPortrait:      ASSET_BASE + 'owner-agnes-kitchen.jpg'
+      cakePotongTarcis:   'assets/agnescake/Aneka Cake Potong (2).jpeg',
+      cakePotongBolu:     'assets/agnescake/Aneka Cake Potong (3).jpeg',
+      rotiManis:          'assets/agnescake/Aneka Roti Manis.jpeg',
+      garlicBread:        'assets/agnescake/Best Seller Roti.jpeg',
+      cemilanMini:        'assets/agnescake/Cemilan 2.jpeg',
+      cemilanBox:         'assets/agnescake/Cemilan.jpeg',
+      dessertBoxBento:    'assets/agnescake/Dessert Box 2.jpeg',
+      dessertBoxSquare:   'assets/agnescake/Dessert Box.jpeg',
+      dessertCollection:  'assets/agnescake/Dessert.jpeg',
+      kueUlangTahun:      'assets/agnescake/Kue Ulangtahun Ready Stok.jpeg',
+      millecrepes:        'assets/agnescake/Millecrepes.jpeg',
+      pizzaHitzRoll:      'assets/agnescake/Pizza.jpeg',
+      rotiSobek:          'assets/agnescake/Roti Sobek.jpeg',
+      tigerSoes:          'assets/agnescake/Tiger Soes.jpeg'
     };
 
-    // Sync static images with ASSETS map
-    document.querySelectorAll('[data-asset-key]').forEach(el => {
-      const src = ASSETS[el.dataset.assetKey];
-      if (!src) return;
-      el.dataset.lightbox = src;
-      const img = el.querySelector('img');
-      if (img) img.src = src;
-    });
-    document.getElementById('ownerImg').src = ASSETS.ownerPortrait;
-    document.getElementById('igProfileImg').src = ASSETS.instagramProfile;
+    const translations = {
+      id: {
+        topLocation: 'Cake & Bakery Sukabumi',
+        topHours: 'Buka Setiap Hari • 07.30 – 21.00 WIB',
+        topOrder: 'Minimal Order H-2 • Order via WhatsApp 0858 1121 3243',
+        navMenu: 'Menu Produk',
+        navCatalog: 'Katalog Poster',
+        navAbout: 'Tentang Kami',
+        navSocial: 'Social Media',
+        navContact: 'Order & Kontak',
+        navCart: 'Pesanan',
+        navOrderWa: 'Order WhatsApp',
+        heroPill: 'Sukabumi Favorite Bakery • Buka Setiap Hari 07.30–21.00 WIB',
+        heroTitle: 'Kue Lembut, <span>Roti Hangat</span> &amp; Dessert Istimewa Setiap Hari.',
+        heroDesc: 'Selamat datang di <strong>Agnes Cake &amp; Bakery</strong>. Dari <em>Tiger Soes</em> isi lumer yang menjadi Best Seller, <em>Garlic Cheese Bread</em>, <em>Millecrepes</em> berlapis lembut, hingga <em>Kue Ulang Tahun Ready Stock</em> &amp; aneka <em>Dessert Box</em> — semua dibuat fresh dengan bahan pilihan di Sukabumi.',
+        heroBtnMenu: 'Jelajahi Semua Menu',
+        metric1: 'Followers Instagram Aktif',
+        metric2Val: '60+ Varian',
+        metric2: 'Cake, Roti, Dessert & Pastry',
+        metric3: 'Minimal Pre-Order Fresh',
+        tagTiger: 'Tiger Soes • 9 Pcs/Box',
+        tagBirthday: 'Kue Ulang Tahun',
+        viewArrow: 'Lihat →',
+        menuEyebrow: 'Katalog Menu Lengkap',
+        menuTitle: 'Pilihan Spesial Agnes Cake & Bakery',
+        menuSubtitle: 'Cari menu favorit Anda, klik gambar untuk melihat poster katalog asli, atau tambahkan ke daftar pesanan untuk langsung dikirim ke WhatsApp kami.',
+        searchPlaceholder: 'Cari varian: Tiger Soes, Tarcis, Roti Sobek, Millecrepes, Dubai Dessert...',
+        tabAll: 'Semua Menu',
+        tabCakePotong: 'Cake Potong & Bolu',
+        tabRoti: 'Roti Manis & Sobek',
+        tabCemilan: 'Cemilan & Tiger Soes',
+        tabDessert: 'Dessert & Bento',
+        tabUltah: 'Kue Ulang Tahun',
+        tabPizza: 'Pizza Hitz & Roll',
+        addBtn: 'Tambah ke Pesanan',
+        emptySearchTitle: 'Menu tidak ditemukan',
+        emptySearchDesc: 'Coba kata kunci lain seperti <em>Tiger Soes</em>, <em>Tarcis</em>, <em>Millecrepes</em>, atau <em>Roti Sobek</em>.',
+        catalogEyebrow: 'Official Product Catalog',
+        catalogTitle: 'Galeri 14 Poster Katalog Resmi',
+        catalogSubtitle: 'Seluruh foto produk asli dari Agnes Cake & Bakery. Klik poster mana saja untuk memperbesar tampilan detail varian produk.',
+        igPosts: 'posts',
+        igFollowers: 'followers',
+        igFollowing: 'following',
+        igOpen: 'Buka Setiap Hari',
+        igMinOrder: 'Minimal Order H-2',
+        igOrderWa: 'Order Via Whatsapp',
+        igFollowBtn: 'Follow di Instagram',
+        aboutTitle: 'Dibuat dengan Cinta, Bahan Premium & Standar Higienis',
+        aboutDesc: 'Berawal dari dapur rumahan di Sukabumi hingga dipercaya oleh ribuan pelanggan setia, <strong>Agnes Cake &amp; Bakery</strong> menghadirkan roti, kue potong, dessert box, hingga kue ulang tahun dengan cita rasa autentik yang selalu konsisten.',
+        pt1Title: 'Buka Setiap Hari',
+        pt2Title: 'Minimal Order H-2',
+        pt2Sub: 'Freshly baked by order',
+        pt3Title: 'Ready Stock Tart',
+        pt4Title: 'Sukabumi Area',
+        pt4Sub: 'Pickup & delivery tersedia',
+        aboutCta: 'Pesan Sekarang via WhatsApp',
+        socialEyebrow: 'Terhubung Bersama Kami',
+        socialTitle: 'Official Social Media & Link Hub',
+        socialSubtitle: 'Ikuti update menu terbaru, promo harian, serta behind-the-scenes baking kami di seluruh kanal resmi Agnes Cake & Bakery.',
+        waLabel: 'WhatsApp Order',
+        linkLabel: 'Official Bio Link',
+        contactEyebrow: 'Pemesanan & Informasi Toko',
+        contactTitle: 'Siap Memesan Kue Favorit Anda?',
+        contactDesc: 'Isi formulir singkat di samping untuk langsung mengirim format pesanan ke WhatsApp admin <strong>Agnes Cake &amp; Bakery</strong>.',
+        infoPhoneLabel: 'WhatsApp / Telepon',
+        infoHoursLabel: 'Jam Operasional',
+        infoHoursVal: 'Buka Setiap Hari • 07.30 – 21.00 WIB',
+        infoLocLabel: 'Lokasi',
+        infoLocVal: 'Sukabumi, Jawa Barat • Minimal Order H-2',
+        formTitle: 'Form Order Cepat WhatsApp',
+        formNameLabel: 'Nama Pemesan',
+        formNamePh: 'Contoh: Rina',
+        formDateLabel: 'Tanggal Ambil / Kirim (Min. H-2)',
+        formProductLabel: 'Produk Pilihan',
+        formProductPh: 'Contoh: 2 Box Tiger Soes Mix, 1 Tarcis Pandan',
+        formNotesLabel: 'Catatan Tambahan (Ucapan Ultah / Alamat)',
+        formNotesPh: 'Tulis catatan atau alamat pengantaran di Sukabumi...',
+        formSubmitBtn: 'Kirim Pesanan ke WhatsApp',
+        footerDesc: 'Cake & Bakery Sukabumi. Menyajikan aneka Cake Potong, Roti Manis, Roti Sobek, Tiger Soes, Millecrepes, Dessert Box, Kue Ulang Tahun & Pizza Hitz setiap hari pukul 07.30–21.00 WIB.',
+        footerNavTitle: 'Navigasi',
+        footerContactTitle: 'Social Media & Kontak',
+        footerNote: 'Minimal Order H-2 • Buka Setiap Hari 07.30 – 21.00 WIB',
+        cartTitle: 'Daftar Pesanan',
+        cartSub: 'Minimal Order H-2 • Kirim ke WhatsApp',
+        cartEmpty: 'Daftar pesanan masih kosong. Pilih produk dari menu terlebih dahulu.',
+        cartCheckout: 'Checkout via WhatsApp (0858 1121 3243)',
+        cartAlertEmpty: 'Silakan tambahkan minimal 1 produk terlebih dahulu.',
+        floatingWa: 'Chat WhatsApp'
+      },
+      en: {
+        topLocation: 'Cake & Bakery Sukabumi',
+        topHours: 'Open Every Day • 07:30 AM – 09:00 PM WIB',
+        topOrder: 'Min. Order 2 Days in Advance (H-2) • WhatsApp 0858 1121 3243',
+        navMenu: 'Our Menu',
+        navCatalog: 'Poster Catalog',
+        navAbout: 'About Us',
+        navSocial: 'Social Media',
+        navContact: 'Order & Contact',
+        navCart: 'Order Bag',
+        navOrderWa: 'Order on WhatsApp',
+        heroPill: 'Sukabumi Favorite Bakery • Open Daily 07:30–21:00 WIB',
+        heroTitle: 'Soft Cakes, <span>Warm Breads</span> &amp; Artisan Desserts Daily.',
+        heroDesc: 'Welcome to <strong>Agnes Cake &amp; Bakery</strong>. From our best-selling creamy <em>Tiger Soes</em>, <em>Garlic Cheese Bread</em>, and delicate layered <em>Millecrepes</em>, to <em>Ready-Stock Birthday Cakes</em> &amp; rich <em>Dessert Boxes</em> — freshly baked in Sukabumi with premium ingredients.',
+        heroBtnMenu: 'Explore Full Menu',
+        metric1: 'Active Instagram Followers',
+        metric2Val: '60+ Varieties',
+        metric2: 'Cakes, Breads, Desserts & Pastries',
+        metric3: 'Advance Fresh Pre-Order',
+        tagTiger: 'Tiger Soes • 9 Pcs/Box',
+        tagBirthday: 'Birthday Cakes',
+        viewArrow: 'View →',
+        menuEyebrow: 'Complete Product Catalog',
+        menuTitle: 'Agnes Cake & Bakery Specialties',
+        menuSubtitle: 'Search your favorite treats, click any image to zoom into the original catalog poster, or add items to send your order directly via WhatsApp.',
+        searchPlaceholder: 'Search flavors: Tiger Soes, Tarcis, Roti Sobek, Millecrepes, Dubai Dessert...',
+        tabAll: 'All Menu',
+        tabCakePotong: 'Cut Cakes & Sponge',
+        tabRoti: 'Sweet & Pull-Apart Breads',
+        tabCemilan: 'Snacks & Tiger Soes',
+        tabDessert: 'Desserts & Bento',
+        tabUltah: 'Birthday Cakes',
+        tabPizza: 'Pizza Hitz & Roll',
+        addBtn: 'Add to Order',
+        emptySearchTitle: 'No menu items found',
+        emptySearchDesc: 'Try another keyword such as <em>Tiger Soes</em>, <em>Tarcis</em>, <em>Millecrepes</em>, or <em>Roti Sobek</em>.',
+        catalogEyebrow: 'Official Product Catalog',
+        catalogTitle: '14 Official Catalog Posters Gallery',
+        catalogSubtitle: 'All authentic product photos from Agnes Cake & Bakery. Click any poster to view full-size flavor details.',
+        igPosts: 'posts',
+        igFollowers: 'followers',
+        igFollowing: 'following',
+        igOpen: 'Open Every Day',
+        igMinOrder: 'Min. Order H-2 (2 Days Prior)',
+        igOrderWa: 'Order Via WhatsApp',
+        igFollowBtn: 'Follow on Instagram',
+        aboutTitle: 'Baked with Love, Premium Ingredients & Hygienic Standards',
+        aboutDesc: 'Starting from a humble home kitchen in Sukabumi and trusted by thousands of loyal customers, <strong>Agnes Cake &amp; Bakery</strong> crafts freshly baked breads, sliced cakes, dessert boxes, and birthday cakes with consistent authentic flavor.',
+        pt1Title: 'Open Every Day',
+        pt2Title: 'Min. Order H-2',
+        pt2Sub: 'Freshly baked to order',
+        pt3Title: 'Ready-Stock Tarts',
+        pt4Title: 'Sukabumi Area',
+        pt4Sub: 'Pickup & delivery available',
+        aboutCta: 'Order Now via WhatsApp',
+        socialEyebrow: 'Connect With Us',
+        socialTitle: 'Official Social Media & Link Hub',
+        socialSubtitle: 'Follow our latest menu drops, daily promos, and behind-the-scenes baking moments across all official Agnes Cake & Bakery channels.',
+        waLabel: 'WhatsApp Order',
+        linkLabel: 'Official Bio Link',
+        contactEyebrow: 'Ordering & Store Information',
+        contactTitle: 'Ready to Order Your Favorite Treats?',
+        contactDesc: 'Fill out the quick form on the right to send your formatted order directly to <strong>Agnes Cake &amp; Bakery</strong> admin on WhatsApp.',
+        infoPhoneLabel: 'WhatsApp / Phone',
+        infoHoursLabel: 'Opening Hours',
+        infoHoursVal: 'Open Every Day • 07:30 – 21:00 WIB',
+        infoLocLabel: 'Location',
+        infoLocVal: 'Sukabumi, West Java • Min. Order H-2',
+        formTitle: 'Quick WhatsApp Order Form',
+        formNameLabel: 'Your Name',
+        formNamePh: 'e.g., Rina',
+        formDateLabel: 'Pickup / Delivery Date (Min. H-2)',
+        formProductLabel: 'Selected Items',
+        formProductPh: 'e.g., 2 Boxes Tiger Soes Mix, 1 Tarcis Pandan',
+        formNotesLabel: 'Additional Notes (Birthday Message / Address)',
+        formNotesPh: 'Enter notes or delivery address in Sukabumi...',
+        formSubmitBtn: 'Send Order to WhatsApp',
+        footerDesc: 'Cake & Bakery Sukabumi. Serving Sliced Cakes, Sweet Breads, Pull-Apart Breads, Tiger Soes, Millecrepes, Dessert Boxes, Birthday Cakes & Pizza Hitz daily from 07:30–21:00 WIB.',
+        footerNavTitle: 'Navigation',
+        footerContactTitle: 'Social Media & Contact',
+        footerNote: 'Min. Order H-2 • Open Daily 07:30 – 21:00 WIB',
+        cartTitle: 'Order List',
+        cartSub: 'Min. Order H-2 • Send via WhatsApp',
+        cartEmpty: 'Your order list is empty. Please add items from the menu first.',
+        cartCheckout: 'Checkout via WhatsApp (0858 1121 3243)',
+        cartAlertEmpty: 'Please add at least 1 product first.',
+        floatingWa: 'Chat WhatsApp'
+      }
+    };
 
     const menuItems = [
       {
         id: 'tiger-soes',
         category: 'cemilan',
-        catLabel: 'Best Seller • Pastry',
-        title: 'Tiger Soes (1 Box Isi 9 Pcs)',
+        catLabel: { id: 'Best Seller • Pastry', en: 'Best Seller • Choux Pastry' },
+        title: { id: 'Tiger Soes (1 Box Isi 9 Pcs)', en: 'Tiger Soes (Box of 9 Pcs)' },
         img: ASSETS.tigerSoes,
-        badge: 'Best Seller',
+        badge: { id: 'Best Seller', en: 'Best Seller' },
         bestseller: true,
         variants: ['Tiger Soes Vanilla', 'Tiger Soes Coklat']
       },
       {
         id: 'tarcis-cake-potong',
         category: 'cake-potong',
-        catLabel: 'Aneka Cake Potong',
-        title: 'Tarcis & Vanila Cake Potong',
+        catLabel: { id: 'Aneka Cake Potong', en: 'Assorted Cut Cakes' },
+        title: { id: 'Tarcis & Vanila Cake Potong', en: 'Tarcis & Vanilla Cut Cakes' },
         img: ASSETS.cakePotongTarcis,
-        badge: 'Favorit Acara',
+        badge: { id: 'Favorit Acara', en: 'Party Favorite' },
         variants: ['Tarcis Pandan', 'Tarcis Redvelvet', 'Vanila Cake Seres Keju', 'Tarcis Coklat', 'Vanila Cake Hias', 'Tarcis Vanilla']
       },
       {
         id: 'bolu-rollcake',
         category: 'cake-potong',
-        catLabel: 'Aneka Cake Potong',
-        title: 'Bolu Jadul & Rollcake',
+        catLabel: { id: 'Aneka Cake Potong', en: 'Sponge & Roll Cakes' },
+        title: { id: 'Bolu Jadul & Rollcake', en: 'Classic Sponge & Roll Cakes' },
         img: ASSETS.cakePotongBolu,
-        badge: 'Klasik Lembut',
+        badge: { id: 'Klasik Lembut', en: 'Soft Classic' },
         variants: ['Bolu Jadul Pandan', 'Bolu Jadul Coklat', 'Rollcake Coklat', 'Rollcake Pandan (Pandan Cheese)']
       },
       {
         id: 'aneka-roti-manis',
         category: 'roti',
-        catLabel: 'Aneka Roti Manis',
-        title: 'Roti Manis & Savoury Buns',
+        catLabel: { id: 'Aneka Roti Manis', en: 'Sweet & Savoury Breads' },
+        title: { id: 'Roti Manis & Savoury Buns', en: 'Sweet Buns & Savoury Breads' },
         img: ASSETS.rotiManis,
-        badge: '10 Varian',
+        badge: { id: '10 Varian', en: '10 Flavors' },
         variants: ['Roti Manis Blueberry', 'Roti Manis Coklat', 'Roti Manis Keju', 'Roti Manis Kopi', 'Roti Manis Matcha', 'Roti Manis Srikaya', 'Sausage Bund', 'Roti Melonpan', 'Pizza Mini', 'Smoked Beef']
       },
       {
         id: 'garlic-coklat-lumer',
         category: 'roti',
-        catLabel: 'Signature Bread',
-        title: 'Garlic Cheese Bread & Roti Coklat Lumer',
+        catLabel: { id: 'Best Seller Roti', en: 'Best-Selling Breads' },
+        title: { id: 'Garlic Cheese Bread & Roti Coklat Lumer', en: 'Garlic Cheese Bread & Molten Choco Bun' },
         img: ASSETS.garlicBread,
-        badge: 'Signature',
+        badge: { id: 'Signature', en: 'Signature' },
         variants: ['Korean Garlic Cheese Bread', 'Roti Coklat Lumer']
       },
       {
         id: 'roti-sobek',
         category: 'roti',
-        catLabel: 'Roti Sobek',
-        title: 'Aneka Roti Sobek Empuk',
+        catLabel: { id: 'Roti Sobek', en: 'Pull-Apart Breads' },
+        title: { id: 'Aneka Roti Sobek Empuk', en: 'Fluffy Pull-Apart Breads (Roti Sobek)' },
         img: ASSETS.rotiSobek,
-        badge: '4 Varian',
+        badge: { id: '4 Varian', en: '4 Flavors' },
         variants: ['Roti Sobek Mix', 'Roti Sobek Coklat Keju', 'Roti Sobek Coklat', 'Roti Sobek Keju']
       },
       {
         id: 'cemilan-mini',
         category: 'cemilan',
-        catLabel: 'Cemilan Mini',
-        title: 'Cemilan Mini & Slice',
+        catLabel: { id: 'Cemilan Mini', en: 'Mini Snacks & Pastries' },
+        title: { id: 'Cemilan Mini & Slice', en: 'Mini Snacks & Brownies Slices' },
         img: ASSETS.cemilanMini,
-        badge: 'Snack Box',
+        badge: { id: 'Snack Box', en: 'Snack Box' },
         variants: ['Lekker Holland Mini', 'Brownies Mini', 'Pie Brownies Mini', 'Brownies Slice', 'Long Cream Puff']
       },
       {
         id: 'cemilan-box',
         category: 'cemilan',
-        catLabel: 'Cemilan Box & Loaf',
-        title: 'Aneka Cemilan Panggang & Cake',
+        catLabel: { id: 'Cemilan Box & Loaf', en: 'Baked Snacks & Loaves' },
+        title: { id: 'Aneka Cemilan Panggang & Cake', en: 'Baked Pies, Brownies & Butter Cakes' },
         img: ASSETS.cemilanBox,
-        badge: '9 Varian',
+        badge: { id: '9 Varian', en: '9 Varieties' },
         variants: ['Pie Brownies', 'Pie Nanas', 'Brownies Panggang', 'Buttercake', 'Banana Milk Crispy', 'Bolu Karamel', 'Lekker Holland', 'Bolu Ketan Keju Lumer', 'Butter Cake']
       },
       {
         id: 'bento-dessert-box',
         category: 'dessert',
-        catLabel: 'Dessert Box & Bento',
-        title: 'Bento Cake & Mousecake',
+        catLabel: { id: 'Dessert Box & Bento', en: 'Dessert Box & Bento' },
+        title: { id: 'Bento Cake & Mousecake', en: 'Bento Cakes & Mousse Cakes' },
         img: ASSETS.dessertBoxBento,
-        badge: '9 Varian',
+        badge: { id: '9 Varian', en: '9 Flavors' },
         variants: ['Redvelvet Dessert', 'Blueberry Dessert', 'Coklat Dessert', 'Bento Cake', 'Bento Mousecake Blueberry', 'Bento Mousecake Coklat', 'Matcha Dessert', 'Bento Mousecake Greentea', 'Bento Mousecake Strawberry']
       },
       {
         id: 'square-dessert-box',
         category: 'dessert',
-        catLabel: 'Dessert Box Square',
-        title: 'Dessert Box Lumer',
+        catLabel: { id: 'Dessert Box Square', en: 'Square Dessert Boxes' },
+        title: { id: 'Dessert Box Lumer', en: 'Creamy Layered Dessert Boxes' },
         img: ASSETS.dessertBoxSquare,
-        badge: 'Creamy',
+        badge: { id: 'Creamy', en: 'Creamy' },
         variants: ['Milkhbath Creamy', 'Ciscuit', 'Nutella', 'Triple Mousecake', 'Tiramisu Box', 'Kue Milo']
       },
       {
         id: 'dessert-collection',
         category: 'dessert',
-        catLabel: 'Dessert Premium',
-        title: 'Tiramisusu, Cheesecake & Dubai Dessert',
+        catLabel: { id: 'Dessert Premium', en: 'Premium Desserts' },
+        title: { id: 'Tiramisusu, Cheesecake & Dubai Dessert', en: 'Tiramisusu, Cheesecake & Dubai Dessert' },
         img: ASSETS.dessertCollection,
-        badge: '10 Varian',
+        badge: { id: '10 Varian', en: '10 Varieties' },
         variants: ['Tiramisusu 6 Layer', 'Japanese Cheese Cake', 'Puding Karamel', 'Burnt Cheese Cake', 'Doble Choco', 'Dubai Dessert', "Devil's Cake", 'Thailand Milk Bun', 'Mousecake Mini', 'Coklat Lava Cake']
       },
       {
         id: 'kue-ulang-tahun',
         category: 'ultah',
-        catLabel: 'Kue Ulang Tahun',
-        title: 'Birthday Cake Ready Stock',
+        catLabel: { id: 'Kue Ulang Tahun', en: 'Birthday Cakes' },
+        title: { id: 'Birthday Cake Ready Stock', en: 'Ready-Stock Birthday Cakes' },
         img: ASSETS.kueUlangTahun,
-        badge: 'Ready Stock',
+        badge: { id: 'Ready Stock', en: 'Ready Stock' },
         variants: ['Matcha Cake', 'Triple Mousecake', 'Rainbow Cake', 'Petite Cake (Size 12)', 'Redvelvet', 'Blackforest Moca Seres (Size 18)']
       },
       {
         id: 'millecrepes',
         category: 'millecrepes',
-        catLabel: 'Millecrepes',
-        title: 'Millecrepes Berlapis Lembut',
+        catLabel: { id: 'Millecrepes', en: 'Mille Crepes' },
+        title: { id: 'Millecrepes Berlapis Lembut', en: 'Delicate Layered Millecrepes' },
         img: ASSETS.millecrepes,
-        badge: '5 Rasa',
+        badge: { id: '5 Rasa', en: '5 Flavors' },
         variants: ['Millecrepes Vanilla', 'Millecrepes Coklat', 'Millecrepes Matcha', 'Millecrepes Redvelvet', 'Millecrepes Tiramisu']
       },
       {
         id: 'pizza-hitz-roll',
         category: 'pizza',
-        catLabel: 'Pizza Series',
-        title: 'Pizza Hitz & Pizza Roll',
+        catLabel: { id: 'Pizza Series', en: 'Pizza Series' },
+        title: { id: 'Pizza Hitz & Pizza Roll', en: 'Pizza Hitz & Pizza Roll' },
         img: ASSETS.pizzaHitzRoll,
-        badge: 'Savoury Hit',
+        badge: { id: 'Savoury Hit', en: 'Savoury Hit' },
         variants: ['Pizza Hitz', 'Pizza Roll']
       }
     ];
 
     const posterList = [
-      { img: ASSETS.cakePotongTarcis,  title: '01. Aneka Cake Potong (Tarcis & Vanila)' },
-      { img: ASSETS.cakePotongBolu,    title: '02. Bolu Jadul & Rollcake' },
-      { img: ASSETS.rotiManis,         title: '03. Aneka Roti Manis' },
-      { img: ASSETS.garlicBread,       title: '04. Garlic Cheese Bread & Coklat Lumer' },
-      { img: ASSETS.cemilanMini,       title: '05. Cemilan Mini & Cream Puff' },
-      { img: ASSETS.cemilanBox,        title: '06. Cemilan Box & Bolu Ketan' },
-      { img: ASSETS.dessertBoxBento,   title: '07. Dessert Box & Bento Mousecake' },
-      { img: ASSETS.dessertBoxSquare,  title: '08. Dessert Box Square Series' },
-      { img: ASSETS.dessertCollection, title: '09. Dessert Collection & Dubai Dessert' },
-      { img: ASSETS.kueUlangTahun,     title: '10. Kue Ulang Tahun Ready Stock' },
-      { img: ASSETS.millecrepes,       title: '11. Millecrepes Series' },
-      { img: ASSETS.pizzaHitzRoll,     title: '12. Pizza Hitz & Pizza Roll' },
-      { img: ASSETS.rotiSobek,         title: '13. Roti Sobek Series' },
-      { img: ASSETS.tigerSoes,         title: '14. Tiger Soes (Best Seller)' }
+      { img: ASSETS.cakePotongTarcis,  title: { id: '01. Aneka Cake Potong (Tarcis & Vanila)', en: '01. Cut Cakes (Tarcis & Vanilla)' } },
+      { img: ASSETS.cakePotongBolu,    title: { id: '02. Bolu Jadul & Rollcake', en: '02. Classic Sponge & Roll Cakes' } },
+      { img: ASSETS.rotiManis,         title: { id: '03. Aneka Roti Manis', en: '03. Assorted Sweet Breads' } },
+      { img: ASSETS.garlicBread,       title: { id: '04. Best Seller Roti (Garlic & Coklat Lumer)', en: '04. Garlic Cheese Bread & Molten Choco' } },
+      { img: ASSETS.cemilanMini,       title: { id: '05. Cemilan Mini & Cream Puff', en: '05. Mini Snacks & Cream Puff' } },
+      { img: ASSETS.cemilanBox,        title: { id: '06. Cemilan Box & Bolu Ketan', en: '06. Snack Boxes & Sticky Rice Cake' } },
+      { img: ASSETS.dessertBoxBento,   title: { id: '07. Dessert Box & Bento Mousecake', en: '07. Dessert Box & Bento Mousse Cake' } },
+      { img: ASSETS.dessertBoxSquare,  title: { id: '08. Dessert Box Square Series', en: '08. Square Dessert Box Series' } },
+      { img: ASSETS.dessertCollection, title: { id: '09. Dessert Collection & Dubai Dessert', en: '09. Dessert Collection & Dubai Dessert' } },
+      { img: ASSETS.kueUlangTahun,     title: { id: '10. Kue Ulang Tahun Ready Stock', en: '10. Ready-Stock Birthday Cakes' } },
+      { img: ASSETS.millecrepes,       title: { id: '11. Millecrepes Series', en: '11. Millecrepes Series' } },
+      { img: ASSETS.pizzaHitzRoll,     title: { id: '12. Pizza Hitz & Pizza Roll', en: '12. Pizza Hitz & Pizza Roll' } },
+      { img: ASSETS.rotiSobek,         title: { id: '13. Roti Sobek Series', en: '13. Pull-Apart Bread Series' } },
+      { img: ASSETS.tigerSoes,         title: { id: '14. Tiger Soes (Best Seller)', en: '14. Tiger Soes (Best Seller)' } }
     ];
 
-    // Graceful SVG fallback if any image filename doesn't exist yet
-    document.addEventListener('error', (e) => {
-      if (e.target.tagName === 'IMG' && !e.target.dataset.fallbackApplied) {
-        e.target.dataset.fallbackApplied = '1';
-        const label = (e.target.alt || 'Agnes Cake & Bakery').replace(/[<>&"]/g, '');
-        e.target.src = `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(`
-          <svg xmlns="http://www.w3.org/2000/svg" width="600" height="500" viewBox="0 0 600 500">
-            <rect width="600" height="500" fill="#0a3f2b"/>
-            <rect x="24" y="24" width="552" height="452" rx="22" fill="none" stroke="#d5b467" stroke-width="3"/>
-            <text x="300" y="235" text-anchor="middle" fill="#e6cf94" font-family="Georgia, serif" font-size="34" font-weight="bold">Agnes Cake &amp; Bakery</text>
-            <text x="300" y="275" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="18">${label}</text>
-          </svg>
-        `)}`;
-      }
-    }, true);
+    let currentLang = localStorage.getItem('agnes_lang') || 'id';
+    let activeCategory = 'all';
+    let cart = [];
 
     const menuGrid = document.getElementById('menuGrid');
     const posterGallery = document.getElementById('posterGallery');
     const searchInput = document.getElementById('menuSearch');
     const categoryTabs = document.getElementById('categoryTabs');
-    let activeCategory = 'all';
+    const cartCountEl = document.getElementById('cartCount');
+    const cartBackdrop = document.getElementById('cartBackdrop');
+    const cartItemsContainer = document.getElementById('cartItemsContainer');
+
+    function applyLanguage(lang) {
+      currentLang = lang;
+      localStorage.setItem('agnes_lang', lang);
+      document.documentElement.lang = lang;
+
+      const t = translations[lang];
+
+      document.querySelectorAll('[data-set-lang]').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.setLang === lang);
+      });
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.dataset.i18n;
+        if (t[key] !== undefined) el.textContent = t[key];
+      });
+
+      document.querySelectorAll('[data-i18n-html]').forEach(el => {
+        const key = el.dataset.i18nHtml;
+        if (t[key] !== undefined) el.innerHTML = t[key];
+      });
+
+      searchInput.placeholder = t.searchPlaceholder;
+      document.getElementById('custName').placeholder = t.formNamePh;
+      document.getElementById('custProduct').placeholder = t.formProductPh;
+      document.getElementById('custNotes').placeholder = t.formNotesPh;
+
+      renderMenu();
+      renderPosters();
+      updateCartUI();
+    }
 
     function renderMenu() {
+      const t = translations[currentLang];
       const q = searchInput.value.trim().toLowerCase();
       const filtered = menuItems.filter(item => {
         const matchCat = activeCategory === 'all' || item.category === activeCategory;
+        const titleStr = item.title[currentLang].toLowerCase();
+        const catStr = item.catLabel[currentLang].toLowerCase();
         const matchQuery = !q ||
-          item.title.toLowerCase().includes(q) ||
-          item.catLabel.toLowerCase().includes(q) ||
+          titleStr.includes(q) ||
+          catStr.includes(q) ||
+          item.title.id.toLowerCase().includes(q) ||
           item.variants.some(v => v.toLowerCase().includes(q));
         return matchCat && matchQuery;
       });
@@ -2066,52 +2367,67 @@
       if (!filtered.length) {
         menuGrid.innerHTML = `
           <div style="grid-column: 1 / -1; text-align:center; padding: 48px 20px; background:#fff; border-radius:24px; border:1px solid var(--cream-200);">
-            <h3 style="font-size:1.7rem; color:var(--cocoa-950); margin-bottom:6px;">Menu tidak ditemukan</h3>
-            <p style="color:var(--text-muted);">Coba kata kunci lain seperti <em>Tiger Soes</em>, <em>Tarcis</em>, <em>Millecrepes</em>, atau <em>Roti Sobek</em>.</p>
+            <h3 style="font-size:1.7rem; color:var(--cocoa-950); margin-bottom:6px;">${t.emptySearchTitle}</h3>
+            <p style="color:var(--text-muted);">${t.emptySearchDesc}</p>
           </div>`;
         return;
       }
 
-      menuGrid.innerHTML = filtered.map(item => `
+      menuGrid.innerHTML = filtered.map(item => {
+        const title = item.title[currentLang];
+        const catLabel = item.catLabel[currentLang];
+        const badge = item.badge[currentLang];
+        const waPrompt = currentLang === 'en'
+          ? `Hello Agnes Cake & Bakery, I would like to order ${title}`
+          : `Halo Agnes Cake & Bakery, saya tertarik memesan ${title}`;
+
+        return `
         <article class="menu-card">
-          <div class="menu-card-media" data-lightbox="${item.img}" data-caption="${item.title}">
-            <img src="${item.img}" alt="${item.title}" loading="lazy" />
-            <span class="menu-badge ${item.bestseller ? 'bestseller' : ''}">${item.badge}</span>
-            <span class="menu-zoom-hint" title="Perbesar Poster">
+          <div class="menu-card-media" data-lightbox="${item.img}" data-caption="${title}">
+            <img src="${item.img}" alt="${title}" loading="lazy" />
+            <span class="menu-badge ${item.bestseller ? 'bestseller' : ''}">${badge}</span>
+            <span class="menu-zoom-hint" title="Zoom">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
             </span>
           </div>
           <div class="menu-card-body">
-            <span class="menu-cat-label">${item.catLabel}</span>
-            <h3 class="menu-title">${item.title}</h3>
+            <span class="menu-cat-label">${catLabel}</span>
+            <h3 class="menu-title">${title}</h3>
             <div class="variant-pills">
               ${item.variants.map(v => `<span class="variant-pill">${v}</span>`).join('')}
             </div>
             <div class="menu-card-footer">
               <button class="add-btn" onclick="addToCart('${item.id}')">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-                Tambah ke Pesanan
+                ${t.addBtn}
               </button>
-              <a class="wa-quick-btn" href="https://wa.me/6285811213243?text=${encodeURIComponent('Halo Agnes Cake & Bakery, saya tertarik memesan ' + item.title)}" target="_blank" rel="noopener" title="Order Langsung via WhatsApp">
+              <a class="wa-quick-btn" href="https://wa.me/6285811213243?text=${encodeURIComponent(waPrompt)}" target="_blank" rel="noopener" title="Order via WhatsApp">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
               </a>
             </div>
           </div>
-        </article>
-      `).join('');
+        </article>`;
+      }).join('');
     }
 
     function renderPosters() {
-      posterGallery.innerHTML = posterList.map(p => `
-        <div class="poster-card" data-lightbox="${p.img}" data-caption="${p.title}">
-          <img src="${p.img}" alt="${p.title}" loading="lazy" />
+      posterGallery.innerHTML = posterList.map(p => {
+        const title = p.title[currentLang];
+        return `
+        <div class="poster-card" data-lightbox="${p.img}" data-caption="${title}">
+          <img src="${p.img}" alt="${title}" loading="lazy" />
           <div class="poster-caption">
-            <span>${p.title}</span>
+            <span>${title}</span>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e6cf94" stroke-width="2"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
           </div>
-        </div>
-      `).join('');
+        </div>`;
+      }).join('');
     }
+
+    // Language toggle events
+    document.querySelectorAll('[data-set-lang]').forEach(btn => {
+      btn.addEventListener('click', () => applyLanguage(btn.dataset.setLang));
+    });
 
     categoryTabs.addEventListener('click', (e) => {
       const btn = e.target.closest('.tab-btn');
@@ -2124,11 +2440,6 @@
 
     searchInput.addEventListener('input', renderMenu);
 
-    let cart = [];
-    const cartCountEl = document.getElementById('cartCount');
-    const cartBackdrop = document.getElementById('cartBackdrop');
-    const cartItemsContainer = document.getElementById('cartItemsContainer');
-
     window.addToCart = function(id) {
       const item = menuItems.find(m => m.id === id);
       if (!item) return;
@@ -2136,7 +2447,7 @@
       if (existing) {
         existing.qty += 1;
       } else {
-        cart.push({ id: item.id, title: item.title, qty: 1 });
+        cart.push({ id: item.id, qty: 1 });
       }
       updateCartUI();
       cartBackdrop.classList.add('open');
@@ -2151,22 +2462,26 @@
     };
 
     function updateCartUI() {
+      const t = translations[currentLang];
       const total = cart.reduce((sum, i) => sum + i.qty, 0);
       cartCountEl.textContent = total;
       if (!cart.length) {
-        cartItemsContainer.innerHTML = `<p style="text-align:center; color:var(--text-muted); padding: 40px 10px;">Daftar pesanan masih kosong. Pilih produk dari menu terlebih dahulu.</p>`;
+        cartItemsContainer.innerHTML = `<p style="text-align:center; color:var(--text-muted); padding: 40px 10px;">${t.cartEmpty}</p>`;
         return;
       }
-      cartItemsContainer.innerHTML = cart.map(c => `
+      cartItemsContainer.innerHTML = cart.map(c => {
+        const item = menuItems.find(m => m.id === c.id);
+        const title = item ? item.title[currentLang] : c.id;
+        return `
         <div class="cart-item">
-          <div style="font-size:0.88rem; font-weight:700; color:var(--cocoa-950);">${c.title}</div>
+          <div style="font-size:0.88rem; font-weight:700; color:var(--cocoa-950);">${title}</div>
           <div class="qty-controls">
             <button class="qty-btn" onclick="changeQty('${c.id}', -1)">-</button>
             <span style="font-weight:700; font-size:0.85rem;">${c.qty}</span>
             <button class="qty-btn" onclick="changeQty('${c.id}', 1)">+</button>
           </div>
-        </div>
-      `).join('');
+        </div>`;
+      }).join('');
     }
 
     document.getElementById('openCartBtn').addEventListener('click', () => {
@@ -2179,12 +2494,20 @@
     });
 
     document.getElementById('checkoutWaBtn').addEventListener('click', () => {
+      const t = translations[currentLang];
       if (!cart.length) {
-        alert('Silakan tambahkan minimal 1 produk terlebih dahulu.');
+        alert(t.cartAlertEmpty);
         return;
       }
-      const listText = cart.map((c, i) => `${i + 1}. ${c.title} (${c.qty}x)`).join('%0A');
-      const msg = `Halo Agnes Cake %26 Bakery, saya ingin memesan:%0A${listText}%0A%0AMohon info ketersediaan & total harganya ya. Terima kasih!`;
+      const listText = cart.map((c, i) => {
+        const item = menuItems.find(m => m.id === c.id);
+        const title = item ? item.title[currentLang] : c.id;
+        return `${i + 1}. ${title} (${c.qty}x)`;
+      }).join('%0A');
+
+      const msg = currentLang === 'en'
+        ? `Hello Agnes Cake %26 Bakery, I would like to order:%0A${listText}%0A%0APlease confirm availability and total price. Thank you!`
+        : `Halo Agnes Cake %26 Bakery, saya ingin memesan:%0A${listText}%0A%0AMohon info ketersediaan & total harganya ya. Terima kasih!`;
       window.open(`https://wa.me/6285811213243?text=${msg}`, '_blank');
     });
 
@@ -2211,7 +2534,9 @@
       const date = document.getElementById('custDate').value;
       const product = document.getElementById('custProduct').value.trim();
       const notes = document.getElementById('custNotes').value.trim();
-      const text = `Halo Agnes Cake & Bakery,%0A%0ANama: ${encodeURIComponent(name)}%0ATanggal Ambil/Kirim: ${encodeURIComponent(date)}%0APesanan: ${encodeURIComponent(product)}%0ACatatan: ${encodeURIComponent(notes || '-')}%0A%0AMohon konfirmasinya ya, terima kasih!`;
+      const text = currentLang === 'en'
+        ? `Hello Agnes Cake %26 Bakery,%0A%0AName: ${encodeURIComponent(name)}%0APickup/Delivery Date: ${encodeURIComponent(date)}%0AOrder: ${encodeURIComponent(product)}%0ANotes: ${encodeURIComponent(notes || '-')}%0A%0APlease confirm my order, thank you!`
+        : `Halo Agnes Cake %26 Bakery,%0A%0ANama: ${encodeURIComponent(name)}%0ATanggal Ambil/Kirim: ${encodeURIComponent(date)}%0APesanan: ${encodeURIComponent(product)}%0ACatatan: ${encodeURIComponent(notes || '-')}%0A%0AMohon konfirmasinya ya, terima kasih!`;
       window.open(`https://wa.me/6285811213243?text=${text}`, '_blank');
     });
 
@@ -2230,8 +2555,8 @@
     document.getElementById('custDate').value = minDate.toISOString().split('T')[0];
     document.getElementById('yearNow').textContent = new Date().getFullYear();
 
-    renderMenu();
-    renderPosters();
+    // Initialize with saved or default language
+    applyLanguage(currentLang);
   </script>
 </body>
 </html>
